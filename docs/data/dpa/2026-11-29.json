@@ -16,11 +16,17 @@
         {
           "at": "2026-11-29T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-11-29T11:05:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-11-29T11:05:59+09:00",
+      "first_sold_out_at": "2026-11-29T11:05:59+09:00",
       "park": "tdl",
       "price": 2500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "big_thunder": {
       "events": [
@@ -183,11 +189,17 @@
         {
           "at": "2026-11-29T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-11-29T11:15:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-11-29T11:15:59+09:00",
+      "first_sold_out_at": "2026-11-29T11:15:59+09:00",
       "park": "tds",
       "price": 2000,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     }
   },
   "date": "2026-11-29",
@@ -201,6 +213,6 @@
       "open": "2026-11-29T09:00:00+09:00"
     }
   },
-  "last_polled_at": "2026-11-29T11:00:59+09:00",
+  "last_polled_at": "2026-11-29T11:15:59+09:00",
   "source": "themeparks.wiki"
 }
