@@ -2112,7 +2112,7 @@
   "crowd_fetched_at": "2026-11-28T11:46:04+09:00",
   "curve_meta": {
     "days_used": 88,
-    "generated_at": "2026-11-29T09:00:39+09:00",
+    "generated_at": "2026-11-29T09:20:39+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -3149,12 +3149,12 @@
               "best": {
                 "hour": 9,
                 "lastcall": false,
-                "minutes": 20
+                "minutes": 21
               },
               "minutes_left_to_buy": 661,
-              "reason": "9時台なら約20分で並べる",
+              "reason": "9時台なら約21分で並べる",
               "verdict": "skip",
-              "yen_per_minute": 100
+              "yen_per_minute": 95
             }
           },
           "price": 2000,
@@ -3449,12 +3449,12 @@
               "best": {
                 "hour": 9,
                 "lastcall": false,
-                "minutes": 15
+                "minutes": 14
               },
               "minutes_left_to_buy": 660,
-              "reason": "9時台なら約15分で並べる",
+              "reason": "9時台なら約14分で並べる",
               "verdict": "skip",
-              "yen_per_minute": 100
+              "yen_per_minute": 107
             }
           },
           "price": 1500,
@@ -4035,12 +4035,12 @@
               "best": {
                 "hour": 9,
                 "lastcall": false,
-                "minutes": 68
+                "minutes": 65
               },
               "minutes_left_to_buy": 356,
-              "reason": "これから並ぶと最短でも68分（9時台）。1分あたり約22円",
+              "reason": "これから並ぶと最短でも65分（9時台）。1分あたり約23円",
               "verdict": "worth",
-              "yen_per_minute": 22
+              "yen_per_minute": 23
             }
           },
           "price": 1500,
@@ -4406,7 +4406,7 @@
         },
         "81-100": {
           "median": "09:35",
-          "samples": 54,
+          "samples": 55,
           "source": "observed"
         }
       },
@@ -4609,12 +4609,18 @@
         }
       }
     },
-    "generated_at": "2026-11-29T09:00:39+09:00",
+    "generated_at": "2026-11-29T09:20:39+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
     {
-      "attractions": {},
+      "attractions": {
+        "frozen_journey": {
+          "final_sold_out_at": "2026-11-29T09:10:59+09:00",
+          "first_sold_out_at": "2026-11-29T09:10:59+09:00",
+          "resale": true
+        }
+      },
       "crowd_pct": {
         "tdl": 85,
         "tds": 89
@@ -5187,8 +5193,19 @@
           {
             "at": "2026-11-29T08:00:59+09:00",
             "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-11-29T09:10:59+09:00",
+            "state": "FINISHED"
+          },
+          {
+            "at": "2026-11-29T09:15:59+09:00",
+            "note": "resale",
+            "state": "AVAILABLE"
           }
         ],
+        "final_sold_out_at": "2026-11-29T09:10:59+09:00",
+        "first_sold_out_at": "2026-11-29T09:10:59+09:00",
         "park": "tds",
         "price": 2500,
         "status_at_close": "on_sale"
@@ -5318,16 +5335,16 @@
         "open": "2026-11-29T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-11-29T08:55:59+09:00",
+    "last_polled_at": "2026-11-29T09:15:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-11-29T09:00:40+09:00",
+  "generated_at": "2026-11-29T09:20:40+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-11-30",
-      "last_run_at": "2026-11-29T08:40:39+09:00",
-      "last_success_at": "2026-11-29T08:40:39+09:00"
+      "last_run_at": "2026-11-29T09:00:40+09:00",
+      "last_success_at": "2026-11-29T09:00:40+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -5344,15 +5361,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数88 observed帯41",
-      "last_run_at": "2026-11-29T09:00:39+09:00",
-      "last_success_at": "2026-11-29T09:00:39+09:00"
+      "last_run_at": "2026-11-29T09:20:39+09:00",
+      "last_success_at": "2026-11-29T09:20:39+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-11-29 待ち24件 DPA12件 から再構成",
+      "last_detail": "2026-11-29 待ち32件 DPA16件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-11-29T09:00:39+09:00",
-      "last_success_at": "2026-11-29T09:00:39+09:00"
+      "last_run_at": "2026-11-29T09:20:39+09:00",
+      "last_success_at": "2026-11-29T09:20:39+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -5375,8 +5392,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "88日分から 15施設 / 時間帯558枠",
-      "last_run_at": "2026-11-29T09:00:39+09:00",
-      "last_success_at": "2026-11-29T09:00:39+09:00"
+      "last_run_at": "2026-11-29T09:20:39+09:00",
+      "last_success_at": "2026-11-29T09:20:39+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -5951,7 +5968,7 @@
         "18": 120,
         "19": 90,
         "20": 60,
-        "9": 95
+        "9": 92
       },
       "frozen_journey": {
         "10": 180,
@@ -5995,7 +6012,7 @@
         "19": 25,
         "20": 15,
         "21": 5,
-        "9": 20
+        "9": 21
       },
       "pooh": {
         "10": 60,
@@ -6025,7 +6042,7 @@
         "19": 40,
         "20": 30,
         "21": 8,
-        "9": 15
+        "9": 14
       },
       "rapunzel_lantern": {
         "10": 80,
@@ -6083,7 +6100,7 @@
         "18": 125,
         "19": 100,
         "20": 60,
-        "9": 68
+        "9": 65
       },
       "toy_story_mania": {
         "10": 140,
@@ -6159,7 +6176,7 @@
         "18": 120,
         "19": 90,
         "20": 60,
-        "9": 95
+        "9": 92
       },
       "frozen_journey": {
         "10": 180,
@@ -6203,7 +6220,7 @@
         "19": 25,
         "20": 15,
         "21": 5,
-        "9": 20
+        "9": 21
       },
       "pooh": {
         "10": 60,
@@ -6233,7 +6250,7 @@
         "19": 40,
         "20": 30,
         "21": 8,
-        "9": 15
+        "9": 14
       },
       "rapunzel_lantern": {
         "10": 80,
@@ -6291,7 +6308,7 @@
         "18": 125,
         "19": 100,
         "20": 60,
-        "9": 68
+        "9": 65
       },
       "toy_story_mania": {
         "10": 140,
@@ -6312,39 +6329,102 @@
   },
   "waits": {
     "tdl": {
-      "daily_max": {},
+      "daily_max": {
+        "baymax": {
+          "at": "2026-11-29T09:15:59+09:00",
+          "minutes": 100
+        },
+        "beauty_and_the_beast": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 140
+        },
+        "big_thunder": {
+          "at": "2026-11-29T09:15:59+09:00",
+          "minutes": 70
+        },
+        "haunted_mansion": {
+          "at": "2026-11-29T09:15:59+09:00",
+          "minutes": 30
+        },
+        "monsters_inc": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 50
+        },
+        "pooh": {
+          "at": "2026-11-29T09:15:59+09:00",
+          "minutes": 50
+        },
+        "splash_mountain": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 60
+        }
+      },
       "last": {
-        "at": "2026-11-29T08:55:59+09:00",
-        "closed": [
-          "baymax",
-          "beauty_and_the_beast",
-          "big_thunder",
-          "haunted_mansion",
-          "monsters_inc",
-          "pooh",
-          "splash_mountain"
-        ],
-        "waits": {}
+        "at": "2026-11-29T09:15:59+09:00",
+        "closed": [],
+        "waits": {
+          "baymax": 100,
+          "beauty_and_the_beast": 140,
+          "big_thunder": 70,
+          "haunted_mansion": 30,
+          "monsters_inc": 50,
+          "pooh": 50,
+          "splash_mountain": 50
+        }
       }
     },
     "tds": {
-      "daily_max": {},
+      "daily_max": {
+        "center_of_the_earth": {
+          "at": "2026-11-29T09:15:59+09:00",
+          "minutes": 80
+        },
+        "frozen_journey": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 40
+        },
+        "peter_pan": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 30
+        },
+        "raging_spirits": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 10
+        },
+        "rapunzel_lantern": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 30
+        },
+        "soaring": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 180
+        },
+        "tower_of_terror": {
+          "at": "2026-11-29T09:10:59+09:00",
+          "minutes": 60
+        },
+        "toy_story_mania": {
+          "at": "2026-11-29T09:15:59+09:00",
+          "minutes": 200
+        }
+      },
       "last": {
-        "at": "2026-11-29T08:55:59+09:00",
+        "at": "2026-11-29T09:15:59+09:00",
         "closed": [
-          "center_of_the_earth",
-          "frozen_journey",
-          "indiana_jones",
-          "peter_pan",
-          "raging_spirits",
-          "rapunzel_lantern",
-          "soaring",
-          "tower_of_terror",
-          "toy_story_mania"
+          "indiana_jones"
         ],
-        "waits": {}
+        "waits": {
+          "center_of_the_earth": 80,
+          "frozen_journey": 40,
+          "peter_pan": 30,
+          "raging_spirits": 10,
+          "rapunzel_lantern": 30,
+          "soaring": 180,
+          "tower_of_terror": 60,
+          "toy_story_mania": 200
+        }
       }
     }
   },
-  "waits_fetched_at": "2026-11-29T08:55:59+09:00"
+  "waits_fetched_at": "2026-11-29T09:15:59+09:00"
 }
