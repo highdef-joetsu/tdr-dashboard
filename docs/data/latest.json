@@ -2334,7 +2334,7 @@
   "crowd_fetched_at": "2026-11-29T10:22:38+09:00",
   "curve_meta": {
     "days_used": 88,
-    "generated_at": "2026-11-29T14:40:42+09:00",
+    "generated_at": "2026-11-29T15:00:42+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -6828,7 +6828,7 @@
         }
       }
     },
-    "generated_at": "2026-11-29T14:40:42+09:00",
+    "generated_at": "2026-11-29T15:00:42+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -7629,16 +7629,16 @@
         "open": "2026-11-29T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-11-29T14:35:59+09:00",
+    "last_polled_at": "2026-11-29T14:55:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-11-29T14:40:43+09:00",
+  "generated_at": "2026-11-29T15:00:43+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-11-30",
-      "last_run_at": "2026-11-29T14:20:46+09:00",
-      "last_success_at": "2026-11-29T14:20:46+09:00"
+      "last_run_at": "2026-11-29T14:40:43+09:00",
+      "last_success_at": "2026-11-29T14:40:43+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -7655,15 +7655,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数88 observed帯41",
-      "last_run_at": "2026-11-29T14:40:42+09:00",
-      "last_success_at": "2026-11-29T14:40:42+09:00"
+      "last_run_at": "2026-11-29T15:00:42+09:00",
+      "last_success_at": "2026-11-29T15:00:42+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-11-29 待ち160件 DPA80件 から再構成",
+      "last_detail": "2026-11-29 待ち168件 DPA84件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-11-29T14:40:42+09:00",
-      "last_success_at": "2026-11-29T14:40:42+09:00"
+      "last_run_at": "2026-11-29T15:00:42+09:00",
+      "last_success_at": "2026-11-29T15:00:42+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -7686,8 +7686,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "88日分から 15施設 / 時間帯558枠",
-      "last_run_at": "2026-11-29T14:40:42+09:00",
-      "last_success_at": "2026-11-29T14:40:42+09:00"
+      "last_run_at": "2026-11-29T15:00:42+09:00",
+      "last_success_at": "2026-11-29T15:00:42+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -8998,8 +8998,8 @@
           "minutes": 100
         },
         "haunted_mansion": {
-          "at": "2026-11-29T09:35:59+09:00",
-          "minutes": 70
+          "at": "2026-11-29T14:55:59+09:00",
+          "minutes": 80
         },
         "monsters_inc": {
           "at": "2026-11-29T09:50:59+09:00",
@@ -9015,16 +9015,16 @@
         }
       },
       "last": {
-        "at": "2026-11-29T14:35:59+09:00",
+        "at": "2026-11-29T14:55:59+09:00",
         "closed": [],
         "waits": {
-          "baymax": 100,
-          "beauty_and_the_beast": 100,
+          "baymax": 140,
+          "beauty_and_the_beast": 120,
           "big_thunder": 70,
-          "haunted_mansion": 60,
+          "haunted_mansion": 80,
           "monsters_inc": 70,
-          "pooh": 70,
-          "splash_mountain": 60
+          "pooh": 60,
+          "splash_mountain": 90
         }
       }
     },
@@ -9064,16 +9064,16 @@
         }
       },
       "last": {
-        "at": "2026-11-29T14:35:59+09:00",
+        "at": "2026-11-29T14:55:59+09:00",
         "closed": [
           "indiana_jones"
         ],
         "waits": {
-          "center_of_the_earth": 180,
-          "frozen_journey": 140,
+          "center_of_the_earth": 160,
+          "frozen_journey": 160,
           "peter_pan": 80,
-          "raging_spirits": 70,
-          "rapunzel_lantern": 60,
+          "raging_spirits": 80,
+          "rapunzel_lantern": 70,
           "soaring": 160,
           "tower_of_terror": 140,
           "toy_story_mania": 140
@@ -9081,5 +9081,5 @@
       }
     }
   },
-  "waits_fetched_at": "2026-11-29T14:35:59+09:00"
+  "waits_fetched_at": "2026-11-29T14:55:59+09:00"
 }
