@@ -2104,7 +2104,7 @@
   "crowd_fetched_at": "2026-11-29T10:22:38+09:00",
   "curve_meta": {
     "days_used": 89,
-    "generated_at": "2026-11-30T10:20:42+09:00",
+    "generated_at": "2026-11-30T10:40:38+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -4601,7 +4601,7 @@
         }
       }
     },
-    "generated_at": "2026-11-30T10:20:43+09:00",
+    "generated_at": "2026-11-30T10:40:39+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -5329,16 +5329,16 @@
         "open": "2026-11-30T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-11-30T10:15:59+09:00",
+    "last_polled_at": "2026-11-30T10:35:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-11-30T10:20:43+09:00",
+  "generated_at": "2026-11-30T10:40:39+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-01",
-      "last_run_at": "2026-11-30T10:19:23+09:00",
-      "last_success_at": "2026-11-30T10:19:23+09:00"
+      "last_run_at": "2026-11-30T10:20:43+09:00",
+      "last_success_at": "2026-11-30T10:20:43+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -5355,15 +5355,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数89 observed帯41",
-      "last_run_at": "2026-11-30T10:20:43+09:00",
-      "last_success_at": "2026-11-30T10:20:43+09:00"
+      "last_run_at": "2026-11-30T10:40:39+09:00",
+      "last_success_at": "2026-11-30T10:40:39+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-11-30 待ち56件 DPA28件 から再構成",
+      "last_detail": "2026-11-30 待ち64件 DPA32件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-11-30T10:20:42+09:00",
-      "last_success_at": "2026-11-30T10:20:42+09:00"
+      "last_run_at": "2026-11-30T10:40:38+09:00",
+      "last_success_at": "2026-11-30T10:40:38+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -5386,8 +5386,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "89日分から 16施設 / 時間帯560枠",
-      "last_run_at": "2026-11-30T10:20:42+09:00",
-      "last_success_at": "2026-11-30T10:20:42+09:00"
+      "last_run_at": "2026-11-30T10:40:38+09:00",
+      "last_success_at": "2026-11-30T10:40:38+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -6121,6 +6121,10 @@
           "at": "2026-11-30T10:15:59+09:00",
           "minutes": 160
         },
+        "beauty_and_the_beast": {
+          "at": "2026-11-30T10:35:59+09:00",
+          "minutes": 100
+        },
         "big_thunder": {
           "at": "2026-11-30T09:50:59+09:00",
           "minutes": 100
@@ -6143,17 +6147,16 @@
         }
       },
       "last": {
-        "at": "2026-11-30T10:15:59+09:00",
-        "closed": [
-          "beauty_and_the_beast"
-        ],
+        "at": "2026-11-30T10:35:59+09:00",
+        "closed": [],
         "waits": {
-          "baymax": 160,
-          "big_thunder": 70,
+          "baymax": 140,
+          "beauty_and_the_beast": 100,
+          "big_thunder": 60,
           "haunted_mansion": 50,
-          "monsters_inc": 70,
+          "monsters_inc": 60,
           "pooh": 60,
-          "splash_mountain": 70
+          "splash_mountain": 60
         }
       }
     },
@@ -6164,28 +6167,28 @@
           "minutes": 160
         },
         "frozen_journey": {
-          "at": "2026-11-30T10:15:59+09:00",
-          "minutes": 180
+          "at": "2026-11-30T10:25:59+09:00",
+          "minutes": 200
         },
         "indiana_jones": {
           "at": "2026-11-30T09:25:59+09:00",
           "minutes": 120
         },
         "peter_pan": {
-          "at": "2026-11-30T10:00:59+09:00",
-          "minutes": 80
+          "at": "2026-11-30T10:25:59+09:00",
+          "minutes": 90
         },
         "raging_spirits": {
-          "at": "2026-11-30T10:05:59+09:00",
-          "minutes": 60
+          "at": "2026-11-30T10:35:59+09:00",
+          "minutes": 80
         },
         "rapunzel_lantern": {
           "at": "2026-11-30T10:10:59+09:00",
           "minutes": 120
         },
         "soaring": {
-          "at": "2026-11-30T10:00:59+09:00",
-          "minutes": 180
+          "at": "2026-11-30T10:25:59+09:00",
+          "minutes": 200
         },
         "tower_of_terror": {
           "at": "2026-11-30T10:10:59+09:00",
@@ -6197,21 +6200,21 @@
         }
       },
       "last": {
-        "at": "2026-11-30T10:15:59+09:00",
+        "at": "2026-11-30T10:35:59+09:00",
         "closed": [],
         "waits": {
           "center_of_the_earth": 160,
-          "frozen_journey": 180,
+          "frozen_journey": 200,
           "indiana_jones": 120,
-          "peter_pan": 80,
-          "raging_spirits": 60,
+          "peter_pan": 90,
+          "raging_spirits": 80,
           "rapunzel_lantern": 120,
-          "soaring": 180,
+          "soaring": 200,
           "tower_of_terror": 140,
           "toy_story_mania": 160
         }
       }
     }
   },
-  "waits_fetched_at": "2026-11-30T10:15:59+09:00"
+  "waits_fetched_at": "2026-11-30T10:35:59+09:00"
 }
