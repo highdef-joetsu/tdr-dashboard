@@ -33,17 +33,17 @@
         }
       },
       "last": {
-        "at": "2026-12-01T18:55:59+09:00",
+        "at": "2026-12-01T19:15:59+09:00",
         "closed": [
-          "pooh"
+          "beauty_and_the_beast"
         ],
         "waits": {
-          "baymax": 50,
-          "beauty_and_the_beast": 60,
-          "big_thunder": 30,
-          "haunted_mansion": 25,
-          "monsters_inc": 30,
-          "splash_mountain": 25
+          "baymax": 40,
+          "big_thunder": 20,
+          "haunted_mansion": 5,
+          "monsters_inc": 20,
+          "pooh": 30,
+          "splash_mountain": 30
         }
       },
       "samples": [
@@ -1777,6 +1777,62 @@
             "monsters_inc": 30,
             "splash_mountain": 25
           }
+        },
+        {
+          "at": "2026-12-01T19:00:59+09:00",
+          "closed": [
+            "beauty_and_the_beast"
+          ],
+          "waits": {
+            "baymax": 50,
+            "big_thunder": 30,
+            "haunted_mansion": 15,
+            "monsters_inc": 30,
+            "pooh": 8,
+            "splash_mountain": 25
+          }
+        },
+        {
+          "at": "2026-12-01T19:05:59+09:00",
+          "closed": [
+            "beauty_and_the_beast"
+          ],
+          "waits": {
+            "baymax": 40,
+            "big_thunder": 30,
+            "haunted_mansion": 10,
+            "monsters_inc": 25,
+            "pooh": 14,
+            "splash_mountain": 25
+          }
+        },
+        {
+          "at": "2026-12-01T19:10:59+09:00",
+          "closed": [
+            "beauty_and_the_beast"
+          ],
+          "waits": {
+            "baymax": 40,
+            "big_thunder": 25,
+            "haunted_mansion": 5,
+            "monsters_inc": 20,
+            "pooh": 30,
+            "splash_mountain": 30
+          }
+        },
+        {
+          "at": "2026-12-01T19:15:59+09:00",
+          "closed": [
+            "beauty_and_the_beast"
+          ],
+          "waits": {
+            "baymax": 40,
+            "big_thunder": 20,
+            "haunted_mansion": 5,
+            "monsters_inc": 20,
+            "pooh": 30,
+            "splash_mountain": 30
+          }
         }
       ],
       "unmapped": [
@@ -1852,18 +1908,18 @@
         }
       },
       "last": {
-        "at": "2026-12-01T18:55:59+09:00",
+        "at": "2026-12-01T19:15:59+09:00",
         "closed": [],
         "waits": {
-          "center_of_the_earth": 100,
-          "frozen_journey": 100,
+          "center_of_the_earth": 90,
+          "frozen_journey": 80,
           "indiana_jones": 90,
           "peter_pan": 20,
-          "raging_spirits": 50,
-          "rapunzel_lantern": 30,
-          "soaring": 120,
+          "raging_spirits": 40,
+          "rapunzel_lantern": 25,
+          "soaring": 90,
           "tower_of_terror": 100,
-          "toy_story_mania": 90
+          "toy_story_mania": 80
         }
       },
       "samples": [
@@ -3841,6 +3897,66 @@
             "soaring": 120,
             "tower_of_terror": 100,
             "toy_story_mania": 90
+          }
+        },
+        {
+          "at": "2026-12-01T19:00:59+09:00",
+          "closed": [],
+          "waits": {
+            "center_of_the_earth": 100,
+            "frozen_journey": 90,
+            "indiana_jones": 90,
+            "peter_pan": 20,
+            "raging_spirits": 50,
+            "rapunzel_lantern": 30,
+            "soaring": 100,
+            "tower_of_terror": 100,
+            "toy_story_mania": 90
+          }
+        },
+        {
+          "at": "2026-12-01T19:05:59+09:00",
+          "closed": [],
+          "waits": {
+            "center_of_the_earth": 100,
+            "frozen_journey": 90,
+            "indiana_jones": 90,
+            "peter_pan": 20,
+            "raging_spirits": 40,
+            "rapunzel_lantern": 25,
+            "soaring": 100,
+            "tower_of_terror": 100,
+            "toy_story_mania": 80
+          }
+        },
+        {
+          "at": "2026-12-01T19:10:59+09:00",
+          "closed": [],
+          "waits": {
+            "center_of_the_earth": 90,
+            "frozen_journey": 80,
+            "indiana_jones": 90,
+            "peter_pan": 20,
+            "raging_spirits": 40,
+            "rapunzel_lantern": 25,
+            "soaring": 90,
+            "tower_of_terror": 100,
+            "toy_story_mania": 80
+          }
+        },
+        {
+          "at": "2026-12-01T19:15:59+09:00",
+          "closed": [],
+          "waits": {
+            "center_of_the_earth": 90,
+            "frozen_journey": 80,
+            "indiana_jones": 90,
+            "peter_pan": 20,
+            "raging_spirits": 40,
+            "rapunzel_lantern": 25,
+            "soaring": 90,
+            "tower_of_terror": 100,
+            "toy_story_mania": 80
           }
         }
       ],
