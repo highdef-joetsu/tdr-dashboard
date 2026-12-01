@@ -2119,7 +2119,7 @@
   "crowd_fetched_at": "2026-11-30T10:59:20+09:00",
   "curve_meta": {
     "days_used": 90,
-    "generated_at": "2026-12-01T18:00:42+09:00",
+    "generated_at": "2026-12-01T18:20:42+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -3370,7 +3370,7 @@
         }
       }
     },
-    "generated_at": "2026-12-01T18:00:42+09:00",
+    "generated_at": "2026-12-01T18:20:42+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -3389,6 +3389,11 @@
         "indiana_jones": {
           "final_sold_out_at": "2026-12-01T12:35:59+09:00",
           "first_sold_out_at": "2026-12-01T12:35:59+09:00",
+          "resale": false
+        },
+        "pooh": {
+          "final_sold_out_at": "2026-12-01T18:00:59+09:00",
+          "first_sold_out_at": "2026-12-01T18:00:59+09:00",
           "resale": false
         },
         "soaring": {
@@ -4096,11 +4101,17 @@
           {
             "at": "2026-12-01T08:00:59+09:00",
             "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-12-01T18:00:59+09:00",
+            "state": "FINISHED"
           }
         ],
+        "final_sold_out_at": "2026-12-01T18:00:59+09:00",
+        "first_sold_out_at": "2026-12-01T18:00:59+09:00",
         "park": "tdl",
         "price": 1500,
-        "status_at_close": "on_sale"
+        "status_at_close": "sold_out"
       },
       "raging_spirits": {
         "events": [
@@ -4192,16 +4203,16 @@
         "open": "2026-12-01T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-12-01T17:55:59+09:00",
+    "last_polled_at": "2026-12-01T18:15:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-01T18:00:43+09:00",
+  "generated_at": "2026-12-01T18:20:43+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-02",
-      "last_run_at": "2026-12-01T17:40:49+09:00",
-      "last_success_at": "2026-12-01T17:40:49+09:00"
+      "last_run_at": "2026-12-01T18:00:43+09:00",
+      "last_success_at": "2026-12-01T18:00:43+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -4218,15 +4229,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数90 observed帯41",
-      "last_run_at": "2026-12-01T18:00:42+09:00",
-      "last_success_at": "2026-12-01T18:00:42+09:00"
+      "last_run_at": "2026-12-01T18:20:42+09:00",
+      "last_success_at": "2026-12-01T18:20:42+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-12-01 待ち238件 DPA119件 から再構成",
+      "last_detail": "2026-12-01 待ち246件 DPA123件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-12-01T18:00:41+09:00",
-      "last_success_at": "2026-12-01T18:00:41+09:00"
+      "last_run_at": "2026-12-01T18:20:42+09:00",
+      "last_success_at": "2026-12-01T18:20:42+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -4249,8 +4260,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "90日分から 16施設 / 時間帯568枠",
-      "last_run_at": "2026-12-01T18:00:42+09:00",
-      "last_success_at": "2026-12-01T18:00:42+09:00"
+      "last_run_at": "2026-12-01T18:20:42+09:00",
+      "last_success_at": "2026-12-01T18:20:42+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -4793,16 +4804,17 @@
         }
       },
       "last": {
-        "at": "2026-12-01T17:55:59+09:00",
-        "closed": [],
+        "at": "2026-12-01T18:15:59+09:00",
+        "closed": [
+          "pooh"
+        ],
         "waits": {
-          "baymax": 60,
-          "beauty_and_the_beast": 90,
+          "baymax": 80,
+          "beauty_and_the_beast": 80,
           "big_thunder": 40,
-          "haunted_mansion": 30,
+          "haunted_mansion": 40,
           "monsters_inc": 40,
-          "pooh": 50,
-          "splash_mountain": 40
+          "splash_mountain": 30
         }
       }
     },
@@ -4846,13 +4858,13 @@
         }
       },
       "last": {
-        "at": "2026-12-01T17:55:59+09:00",
+        "at": "2026-12-01T18:15:59+09:00",
         "closed": [],
         "waits": {
-          "center_of_the_earth": 140,
+          "center_of_the_earth": 100,
           "frozen_journey": 120,
           "indiana_jones": 120,
-          "peter_pan": 30,
+          "peter_pan": 25,
           "raging_spirits": 50,
           "rapunzel_lantern": 40,
           "soaring": 120,
@@ -4862,5 +4874,5 @@
       }
     }
   },
-  "waits_fetched_at": "2026-12-01T17:55:59+09:00"
+  "waits_fetched_at": "2026-12-01T18:15:59+09:00"
 }
