@@ -2429,7 +2429,7 @@
   "crowd_fetched_at": "2026-12-01T18:25:14+09:00",
   "curve_meta": {
     "days_used": 90,
-    "generated_at": "2026-12-01T18:40:41+09:00",
+    "generated_at": "2026-12-01T19:00:40+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -4926,7 +4926,7 @@
         }
       }
     },
-    "generated_at": "2026-12-01T18:40:41+09:00",
+    "generated_at": "2026-12-01T19:00:41+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -5770,16 +5770,16 @@
         "open": "2026-12-01T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-12-01T18:35:59+09:00",
+    "last_polled_at": "2026-12-01T18:55:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-01T18:40:41+09:00",
+  "generated_at": "2026-12-01T19:00:41+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-02",
-      "last_run_at": "2026-12-01T18:25:15+09:00",
-      "last_success_at": "2026-12-01T18:25:15+09:00"
+      "last_run_at": "2026-12-01T18:40:41+09:00",
+      "last_success_at": "2026-12-01T18:40:41+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -5796,15 +5796,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数90 observed帯41",
-      "last_run_at": "2026-12-01T18:40:41+09:00",
-      "last_success_at": "2026-12-01T18:40:41+09:00"
+      "last_run_at": "2026-12-01T19:00:41+09:00",
+      "last_success_at": "2026-12-01T19:00:41+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-12-01 待ち254件 DPA127件 から再構成",
+      "last_detail": "2026-12-01 待ち262件 DPA131件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-12-01T18:40:40+09:00",
-      "last_success_at": "2026-12-01T18:40:40+09:00"
+      "last_run_at": "2026-12-01T19:00:40+09:00",
+      "last_success_at": "2026-12-01T19:00:40+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -5827,8 +5827,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "90日分から 16施設 / 時間帯568枠",
-      "last_run_at": "2026-12-01T18:40:41+09:00",
-      "last_success_at": "2026-12-01T18:40:41+09:00"
+      "last_run_at": "2026-12-01T19:00:40+09:00",
+      "last_success_at": "2026-12-01T19:00:40+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -6363,7 +6363,7 @@
         "15": 80,
         "16": 80,
         "17": 85,
-        "18": 80,
+        "18": 78,
         "19": 50,
         "20": 40,
         "21": 20,
@@ -6571,7 +6571,7 @@
         "15": 80,
         "16": 80,
         "17": 85,
-        "18": 80,
+        "18": 78,
         "19": 50,
         "20": 40,
         "21": 20,
@@ -6788,17 +6788,17 @@
         }
       },
       "last": {
-        "at": "2026-12-01T18:35:59+09:00",
+        "at": "2026-12-01T18:55:59+09:00",
         "closed": [
           "pooh"
         ],
         "waits": {
-          "baymax": 60,
-          "beauty_and_the_beast": 70,
-          "big_thunder": 40,
-          "haunted_mansion": 30,
-          "monsters_inc": 40,
-          "splash_mountain": 40
+          "baymax": 50,
+          "beauty_and_the_beast": 60,
+          "big_thunder": 30,
+          "haunted_mansion": 25,
+          "monsters_inc": 30,
+          "splash_mountain": 25
         }
       }
     },
@@ -6842,21 +6842,21 @@
         }
       },
       "last": {
-        "at": "2026-12-01T18:35:59+09:00",
+        "at": "2026-12-01T18:55:59+09:00",
         "closed": [],
         "waits": {
           "center_of_the_earth": 100,
-          "frozen_journey": 120,
-          "indiana_jones": 100,
-          "peter_pan": 30,
-          "raging_spirits": 40,
-          "rapunzel_lantern": 40,
+          "frozen_journey": 100,
+          "indiana_jones": 90,
+          "peter_pan": 20,
+          "raging_spirits": 50,
+          "rapunzel_lantern": 30,
           "soaring": 120,
           "tower_of_terror": 100,
-          "toy_story_mania": 100
+          "toy_story_mania": 90
         }
       }
     }
   },
-  "waits_fetched_at": "2026-12-01T18:35:59+09:00"
+  "waits_fetched_at": "2026-12-01T18:55:59+09:00"
 }
