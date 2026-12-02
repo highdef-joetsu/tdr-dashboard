@@ -2377,7 +2377,7 @@
   "crowd_fetched_at": "2026-12-01T18:25:14+09:00",
   "curve_meta": {
     "days_used": 91,
-    "generated_at": "2026-12-02T18:00:43+09:00",
+    "generated_at": "2026-12-02T18:20:42+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -4027,7 +4027,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 513,
+              "minutes_left_to_buy": 511,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4038,7 +4038,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 453,
+              "minutes_left_to_buy": 451,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4049,7 +4049,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 393,
+              "minutes_left_to_buy": 391,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4060,7 +4060,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 333,
+              "minutes_left_to_buy": 331,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4071,7 +4071,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 273,
+              "minutes_left_to_buy": 271,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4082,7 +4082,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 213,
+              "minutes_left_to_buy": 211,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4093,7 +4093,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 153,
+              "minutes_left_to_buy": 151,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4104,7 +4104,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 93,
+              "minutes_left_to_buy": 91,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4115,7 +4115,7 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 33,
+              "minutes_left_to_buy": 31,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
@@ -4126,8 +4126,8 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": -27,
-              "reason": "売切目安 18:33 を過ぎている。並ぶなら19時台が最短で約30分",
+              "minutes_left_to_buy": -29,
+              "reason": "売切目安 18:31 を過ぎている。並ぶなら19時台が最短で約30分",
               "verdict": "sold_out",
               "yen_per_minute": 50
             },
@@ -4137,8 +4137,8 @@
                 "lastcall": true,
                 "minutes": 5
               },
-              "minutes_left_to_buy": -87,
-              "reason": "売切目安 18:33 を過ぎている。並ぶなら21時台が最短で約5分",
+              "minutes_left_to_buy": -89,
+              "reason": "売切目安 18:31 を過ぎている。並ぶなら21時台が最短で約5分",
               "verdict": "sold_out",
               "yen_per_minute": 300
             },
@@ -4148,8 +4148,8 @@
                 "lastcall": true,
                 "minutes": 5
               },
-              "minutes_left_to_buy": -147,
-              "reason": "売切目安 18:33 を過ぎている。並ぶなら21時台が最短で約5分",
+              "minutes_left_to_buy": -149,
+              "reason": "売切目安 18:31 を過ぎている。並ぶなら21時台が最短で約5分",
               "verdict": "sold_out",
               "yen_per_minute": 300
             },
@@ -4159,14 +4159,14 @@
                 "lastcall": false,
                 "minutes": 30
               },
-              "minutes_left_to_buy": 573,
+              "minutes_left_to_buy": 571,
               "reason": "19時台なら約30分で並べる",
               "verdict": "skip",
               "yen_per_minute": 50
             }
           },
           "price": 1500,
-          "sold_out_at": "18:33"
+          "sold_out_at": "18:31"
         },
         "tower_of_terror": {
           "band": "81-100",
@@ -4545,7 +4545,7 @@
           "band": "61-80",
           "no_hours": true,
           "price": 1500,
-          "sold_out_at": "18:33"
+          "sold_out_at": "18:31"
         },
         "tower_of_terror": {
           "band": "81-100",
@@ -4819,8 +4819,8 @@
           "source": "observed"
         },
         "61-80": {
-          "median": "18:33",
-          "samples": 34,
+          "median": "18:31",
+          "samples": 35,
           "source": "observed"
         },
         "81-100": {
@@ -4874,7 +4874,7 @@
         }
       }
     },
-    "generated_at": "2026-12-02T18:00:43+09:00",
+    "generated_at": "2026-12-02T18:20:42+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -4903,6 +4903,11 @@
         "soaring": {
           "final_sold_out_at": "2026-12-02T12:00:59+09:00",
           "first_sold_out_at": "2026-12-02T12:00:59+09:00",
+          "resale": false
+        },
+        "splash_mountain": {
+          "final_sold_out_at": "2026-12-02T18:00:59+09:00",
+          "first_sold_out_at": "2026-12-02T18:00:59+09:00",
           "resale": false
         },
         "tower_of_terror": {
@@ -5532,13 +5537,18 @@
           {
             "at": "2026-12-02T15:15:59+09:00",
             "state": "FINISHED"
+          },
+          {
+            "at": "2026-12-02T18:10:59+09:00",
+            "note": "resale",
+            "state": "AVAILABLE"
           }
         ],
         "final_sold_out_at": "2026-12-02T15:15:59+09:00",
         "first_sold_out_at": "2026-12-02T09:40:59+09:00",
         "park": "tds",
         "price": 2500,
-        "status_at_close": "sold_out"
+        "status_at_close": "on_sale"
       },
       "haunted_mansion": {
         "events": [
@@ -5644,11 +5654,17 @@
           {
             "at": "2026-12-02T08:00:59+09:00",
             "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-12-02T18:00:59+09:00",
+            "state": "FINISHED"
           }
         ],
+        "final_sold_out_at": "2026-12-02T18:00:59+09:00",
+        "first_sold_out_at": "2026-12-02T18:00:59+09:00",
         "park": "tdl",
         "price": 1500,
-        "status_at_close": "on_sale"
+        "status_at_close": "sold_out"
       },
       "tower_of_terror": {
         "events": [
@@ -5696,16 +5712,16 @@
         "open": "2026-12-02T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-12-02T17:55:59+09:00",
+    "last_polled_at": "2026-12-02T18:15:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-02T18:00:44+09:00",
+  "generated_at": "2026-12-02T18:20:42+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-03",
-      "last_run_at": "2026-12-02T17:40:44+09:00",
-      "last_success_at": "2026-12-02T17:40:44+09:00"
+      "last_run_at": "2026-12-02T18:00:44+09:00",
+      "last_success_at": "2026-12-02T18:00:44+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -5722,15 +5738,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数91 observed帯41",
-      "last_run_at": "2026-12-02T18:00:43+09:00",
-      "last_success_at": "2026-12-02T18:00:43+09:00"
+      "last_run_at": "2026-12-02T18:20:42+09:00",
+      "last_success_at": "2026-12-02T18:20:42+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-12-02 待ち240件 DPA120件 から再構成",
+      "last_detail": "2026-12-02 待ち248件 DPA124件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-12-02T18:00:42+09:00",
-      "last_success_at": "2026-12-02T18:00:42+09:00"
+      "last_run_at": "2026-12-02T18:20:41+09:00",
+      "last_success_at": "2026-12-02T18:20:41+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -5753,8 +5769,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "91日分から 16施設 / 時間帯569枠",
-      "last_run_at": "2026-12-02T18:00:43+09:00",
-      "last_success_at": "2026-12-02T18:00:43+09:00"
+      "last_run_at": "2026-12-02T18:20:42+09:00",
+      "last_success_at": "2026-12-02T18:20:42+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -6702,8 +6718,8 @@
           "minutes": 50
         },
         "monsters_inc": {
-          "at": "2026-12-02T09:45:59+09:00",
-          "minutes": 60
+          "at": "2026-12-02T18:00:59+09:00",
+          "minutes": 70
         },
         "pooh": {
           "at": "2026-12-02T09:50:59+09:00",
@@ -6715,16 +6731,16 @@
         }
       },
       "last": {
-        "at": "2026-12-02T17:55:59+09:00",
+        "at": "2026-12-02T18:15:59+09:00",
         "closed": [
           "pooh"
         ],
         "waits": {
           "baymax": 70,
-          "beauty_and_the_beast": 100,
+          "beauty_and_the_beast": 90,
           "big_thunder": 50,
-          "haunted_mansion": 50,
-          "monsters_inc": 60,
+          "haunted_mansion": 40,
+          "monsters_inc": 70,
           "splash_mountain": 50
         }
       }
@@ -6769,21 +6785,21 @@
         }
       },
       "last": {
-        "at": "2026-12-02T17:55:59+09:00",
+        "at": "2026-12-02T18:15:59+09:00",
         "closed": [],
         "waits": {
           "center_of_the_earth": 140,
-          "frozen_journey": 140,
+          "frozen_journey": 120,
           "indiana_jones": 0,
-          "peter_pan": 60,
-          "raging_spirits": 80,
-          "rapunzel_lantern": 50,
-          "soaring": 120,
+          "peter_pan": 70,
+          "raging_spirits": 60,
+          "rapunzel_lantern": 40,
+          "soaring": 140,
           "tower_of_terror": 140,
           "toy_story_mania": 120
         }
       }
     }
   },
-  "waits_fetched_at": "2026-12-02T17:55:59+09:00"
+  "waits_fetched_at": "2026-12-02T18:15:59+09:00"
 }
