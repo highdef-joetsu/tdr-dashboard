@@ -2680,7 +2680,7 @@
   "crowd_fetched_at": "2026-12-05T11:30:20+09:00",
   "curve_meta": {
     "days_used": 94,
-    "generated_at": "2026-12-05T16:42:16+09:00",
+    "generated_at": "2026-12-06T01:36:21+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -7015,7 +7015,7 @@
         },
         "81-100": {
           "median": "20:00",
-          "samples": 60,
+          "samples": 61,
           "source": "observed"
         }
       },
@@ -7059,7 +7059,7 @@
         },
         "81-100": {
           "median": "20:00",
-          "samples": 60,
+          "samples": 61,
           "source": "observed"
         }
       },
@@ -7081,7 +7081,7 @@
         },
         "81-100": {
           "median": "20:01",
-          "samples": 60,
+          "samples": 61,
           "source": "observed"
         }
       },
@@ -7174,7 +7174,7 @@
         }
       }
     },
-    "generated_at": "2026-12-05T21:33:19+09:00",
+    "generated_at": "2026-12-06T01:36:22+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -7201,7 +7201,7 @@
           "resale": false
         },
         "frozen_journey": {
-          "final_sold_out_at": "2026-12-05T15:10:59+09:00",
+          "final_sold_out_at": "2026-12-05T18:10:59+09:00",
           "first_sold_out_at": "2026-12-05T09:30:59+09:00",
           "resale": true
         },
@@ -7220,9 +7220,24 @@
           "first_sold_out_at": "2026-12-05T16:10:59+09:00",
           "resale": false
         },
+        "peter_pan": {
+          "final_sold_out_at": "2026-12-05T18:55:59+09:00",
+          "first_sold_out_at": "2026-12-05T18:55:59+09:00",
+          "resale": false
+        },
         "pooh": {
           "final_sold_out_at": "2026-12-05T13:20:59+09:00",
           "first_sold_out_at": "2026-12-05T13:20:59+09:00",
+          "resale": false
+        },
+        "raging_spirits": {
+          "final_sold_out_at": "2026-12-05T20:05:59+09:00",
+          "first_sold_out_at": "2026-12-05T20:05:59+09:00",
+          "resale": false
+        },
+        "rapunzel_lantern": {
+          "final_sold_out_at": "2026-12-05T20:05:59+09:00",
+          "first_sold_out_at": "2026-12-05T20:05:59+09:00",
           "resale": false
         },
         "soaring": {
@@ -7897,9 +7912,18 @@
           {
             "at": "2026-12-05T15:10:59+09:00",
             "state": "FINISHED"
+          },
+          {
+            "at": "2026-12-05T18:05:59+09:00",
+            "note": "resale",
+            "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-12-05T18:10:59+09:00",
+            "state": "FINISHED"
           }
         ],
-        "final_sold_out_at": "2026-12-05T15:10:59+09:00",
+        "final_sold_out_at": "2026-12-05T18:10:59+09:00",
         "first_sold_out_at": "2026-12-05T09:30:59+09:00",
         "park": "tds",
         "price": 2500,
@@ -7960,11 +7984,17 @@
           {
             "at": "2026-12-05T08:00:59+09:00",
             "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-12-05T18:55:59+09:00",
+            "state": "FINISHED"
           }
         ],
+        "final_sold_out_at": "2026-12-05T18:55:59+09:00",
+        "first_sold_out_at": "2026-12-05T18:55:59+09:00",
         "park": "tds",
         "price": 2000,
-        "status_at_close": "on_sale"
+        "status_at_close": "sold_out"
       },
       "pooh": {
         "events": [
@@ -7988,22 +8018,34 @@
           {
             "at": "2026-12-05T08:00:59+09:00",
             "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-12-05T20:05:59+09:00",
+            "state": "FINISHED"
           }
         ],
+        "final_sold_out_at": "2026-12-05T20:05:59+09:00",
+        "first_sold_out_at": "2026-12-05T20:05:59+09:00",
         "park": "tds",
         "price": 1500,
-        "status_at_close": "on_sale"
+        "status_at_close": "sold_out"
       },
       "rapunzel_lantern": {
         "events": [
           {
             "at": "2026-12-05T08:00:59+09:00",
             "state": "AVAILABLE"
+          },
+          {
+            "at": "2026-12-05T20:05:59+09:00",
+            "state": "FINISHED"
           }
         ],
+        "final_sold_out_at": "2026-12-05T20:05:59+09:00",
+        "first_sold_out_at": "2026-12-05T20:05:59+09:00",
         "park": "tds",
         "price": 2000,
-        "status_at_close": "on_sale"
+        "status_at_close": "sold_out"
       },
       "soaring": {
         "events": [
@@ -8085,16 +8127,16 @@
         "open": "2026-12-05T09:00:00+09:00"
       }
     },
-    "last_polled_at": "2026-12-05T16:40:59+09:00",
+    "last_polled_at": "2026-12-05T21:55:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-05T21:33:20+09:00",
+  "generated_at": "2026-12-06T01:36:22+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-06",
-      "last_run_at": "2026-12-05T16:42:17+09:00",
-      "last_success_at": "2026-12-05T16:42:17+09:00"
+      "last_run_at": "2026-12-05T21:33:20+09:00",
+      "last_success_at": "2026-12-05T21:33:20+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -8111,15 +8153,15 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数94 observed帯41",
-      "last_run_at": "2026-12-05T21:33:19+09:00",
-      "last_success_at": "2026-12-05T21:33:19+09:00"
+      "last_run_at": "2026-12-06T01:36:22+09:00",
+      "last_success_at": "2026-12-06T01:36:22+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-12-05 待ち210件 DPA105件 から再構成",
+      "last_detail": "2026-12-05 待ち336件 DPA168件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-12-05T16:42:16+09:00",
-      "last_success_at": "2026-12-05T16:42:16+09:00"
+      "last_run_at": "2026-12-06T01:36:21+09:00",
+      "last_success_at": "2026-12-06T01:36:21+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -8142,8 +8184,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "94日分から 16施設 / 時間帯569枠",
-      "last_run_at": "2026-12-05T16:42:16+09:00",
-      "last_success_at": "2026-12-05T16:42:16+09:00"
+      "last_run_at": "2026-12-06T01:36:21+09:00",
+      "last_success_at": "2026-12-06T01:36:21+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -9017,7 +9059,7 @@
         "14": 80,
         "15": 85,
         "16": 90,
-        "17": 92,
+        "17": 95,
         "18": 90,
         "19": 70,
         "20": 50,
@@ -9047,10 +9089,10 @@
         "14": 50,
         "15": 50,
         "16": 60,
-        "17": 55,
+        "17": 58,
         "18": 50,
         "19": 40,
-        "20": 35,
+        "20": 38,
         "21": 8,
         "9": 60
       },
@@ -9090,7 +9132,7 @@
         "14": 60,
         "15": 60,
         "16": 60,
-        "17": 60,
+        "17": 62,
         "18": 50,
         "19": 40,
         "20": 30,
@@ -9135,7 +9177,7 @@
         "14": 80,
         "15": 90,
         "16": 90,
-        "17": 85,
+        "17": 88,
         "18": 70,
         "19": 40,
         "20": 30,
@@ -9153,7 +9195,7 @@
         "17": 50,
         "18": 40,
         "19": 28,
-        "20": 21,
+        "20": 22,
         "21": 5,
         "9": 40
       },
@@ -9165,7 +9207,7 @@
         "14": 140,
         "15": 140,
         "16": 140,
-        "17": 150,
+        "17": 155,
         "18": 130,
         "19": 95,
         "20": 65,
@@ -9194,7 +9236,7 @@
         "14": 120,
         "15": 140,
         "16": 140,
-        "17": 150,
+        "17": 155,
         "18": 120,
         "19": 100,
         "20": 70,
@@ -9225,7 +9267,7 @@
         "14": 80,
         "15": 85,
         "16": 90,
-        "17": 92,
+        "17": 95,
         "18": 90,
         "19": 70,
         "20": 50,
@@ -9255,10 +9297,10 @@
         "14": 50,
         "15": 50,
         "16": 60,
-        "17": 55,
+        "17": 58,
         "18": 50,
         "19": 40,
-        "20": 35,
+        "20": 38,
         "21": 8,
         "9": 60
       },
@@ -9298,7 +9340,7 @@
         "14": 60,
         "15": 60,
         "16": 60,
-        "17": 60,
+        "17": 62,
         "18": 50,
         "19": 40,
         "20": 30,
@@ -9343,7 +9385,7 @@
         "14": 80,
         "15": 90,
         "16": 90,
-        "17": 85,
+        "17": 88,
         "18": 70,
         "19": 40,
         "20": 30,
@@ -9361,7 +9403,7 @@
         "17": 50,
         "18": 40,
         "19": 28,
-        "20": 21,
+        "20": 22,
         "21": 5,
         "9": 40
       },
@@ -9373,7 +9415,7 @@
         "14": 140,
         "15": 140,
         "16": 140,
-        "17": 150,
+        "17": 155,
         "18": 130,
         "19": 95,
         "20": 65,
@@ -9402,7 +9444,7 @@
         "14": 120,
         "15": 140,
         "16": 140,
-        "17": 150,
+        "17": 155,
         "18": 120,
         "19": 100,
         "20": 70,
@@ -9433,16 +9475,16 @@
           "minutes": 160
         },
         "beauty_and_the_beast": {
-          "at": "2026-12-05T16:35:59+09:00",
-          "minutes": 200
+          "at": "2026-12-05T16:45:59+09:00",
+          "minutes": 220
         },
         "big_thunder": {
           "at": "2026-12-05T09:40:59+09:00",
           "minutes": 120
         },
         "haunted_mansion": {
-          "at": "2026-12-05T16:40:59+09:00",
-          "minutes": 100
+          "at": "2026-12-05T17:00:59+09:00",
+          "minutes": 120
         },
         "monsters_inc": {
           "at": "2026-12-05T10:00:59+09:00",
@@ -9458,17 +9500,17 @@
         }
       },
       "last": {
-        "at": "2026-12-05T16:40:59+09:00",
-        "closed": [],
-        "waits": {
-          "baymax": 120,
-          "beauty_and_the_beast": 200,
-          "big_thunder": 100,
-          "haunted_mansion": 100,
-          "monsters_inc": 80,
-          "pooh": 82,
-          "splash_mountain": 90
-        }
+        "at": "2026-12-05T21:55:59+09:00",
+        "closed": [
+          "baymax",
+          "beauty_and_the_beast",
+          "big_thunder",
+          "haunted_mansion",
+          "monsters_inc",
+          "pooh",
+          "splash_mountain"
+        ],
+        "waits": {}
       }
     },
     "tds": {
@@ -9511,21 +9553,21 @@
         }
       },
       "last": {
-        "at": "2026-12-05T16:40:59+09:00",
-        "closed": [],
-        "waits": {
-          "center_of_the_earth": 180,
-          "frozen_journey": 180,
-          "indiana_jones": 200,
-          "peter_pan": 100,
-          "raging_spirits": 120,
-          "rapunzel_lantern": 120,
-          "soaring": 180,
-          "tower_of_terror": 200,
-          "toy_story_mania": 200
-        }
+        "at": "2026-12-05T21:55:59+09:00",
+        "closed": [
+          "center_of_the_earth",
+          "frozen_journey",
+          "indiana_jones",
+          "peter_pan",
+          "raging_spirits",
+          "rapunzel_lantern",
+          "soaring",
+          "tower_of_terror",
+          "toy_story_mania"
+        ],
+        "waits": {}
       }
     }
   },
-  "waits_fetched_at": "2026-12-05T16:40:59+09:00"
+  "waits_fetched_at": "2026-12-05T21:55:59+09:00"
 }
