@@ -145,7 +145,26 @@
       "watch": true
     }
   ],
-  "changes": {},
+  "changes": {
+    "2026-12-07": [
+      {
+        "after": "販売なし",
+        "at": "2026-12-07T23:06:29+09:00",
+        "before": "販売中",
+        "kind": "ticket_status",
+        "label": "チケット販売状況",
+        "park": "tds"
+      },
+      {
+        "after": "販売なし",
+        "at": "2026-12-07T23:06:29+09:00",
+        "before": "販売中",
+        "kind": "ticket_status",
+        "label": "チケット販売状況",
+        "park": "tdl"
+      }
+    ]
+  },
   "closures": {
     "2026-12-07": {
       "tdl": {
@@ -7177,7 +7196,7 @@
         }
       }
     },
-    "generated_at": "2026-12-07T22:18:51+09:00",
+    "generated_at": "2026-12-07T23:08:42+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -8156,13 +8175,13 @@
     "last_polled_at": "2026-12-07T21:55:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-07T22:18:52+09:00",
+  "generated_at": "2026-12-07T23:08:43+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-08",
-      "last_run_at": "2026-12-07T11:53:21+09:00",
-      "last_success_at": "2026-12-07T11:53:21+09:00"
+      "last_run_at": "2026-12-07T22:18:52+09:00",
+      "last_success_at": "2026-12-07T22:18:52+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -8179,8 +8198,8 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数96 observed帯41",
-      "last_run_at": "2026-12-07T22:18:51+09:00",
-      "last_success_at": "2026-12-07T22:18:51+09:00"
+      "last_run_at": "2026-12-07T23:08:42+09:00",
+      "last_success_at": "2026-12-07T23:08:42+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
@@ -8191,9 +8210,9 @@
     },
     "official": {
       "consecutive_failures": 0,
-      "last_detail": "2日分 変更0件 (2026-12-07, 2026-12-08)",
-      "last_run_at": "2026-12-07T11:50:58+09:00",
-      "last_success_at": "2026-12-07T11:50:58+09:00"
+      "last_detail": "2日分 変更2件 (2026-12-07, 2026-12-08)",
+      "last_run_at": "2026-12-07T23:08:42+09:00",
+      "last_success_at": "2026-12-07T23:08:42+09:00"
     },
     "rollup": {
       "consecutive_failures": 0,
@@ -8218,7 +8237,7 @@
   "official": {
     "2026-12-07": {
       "date": "2026-12-07",
-      "fetched_at": "2026-12-07T11:48:51+09:00",
+      "fetched_at": "2026-12-07T23:06:29+09:00",
       "parks": {
         "tdl": {
           "greetings": [
@@ -8385,7 +8404,7 @@
           ],
           "ticket": {
             "adult_1day": 10900,
-            "status": "販売中"
+            "status": "販売なし"
           }
         },
         "tds": {
@@ -8562,7 +8581,7 @@
           ],
           "ticket": {
             "adult_1day": 10900,
-            "status": "販売中"
+            "status": "販売なし"
           }
         }
       },
@@ -8570,7 +8589,7 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "fetched_at": "2026-12-07T11:48:51+09:00",
+      "fetched_at": "2026-12-07T23:06:29+09:00",
       "parks": {
         "tdl": {
           "greetings": [
