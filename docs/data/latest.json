@@ -1698,7 +1698,7 @@
         "hours": "09:00-21:00"
       },
       "2026-12-07": {
-        "crowd_pct": 84,
+        "crowd_pct": 38,
         "forecast_pct": 83,
         "hours": "09:00-21:00"
       },
@@ -1708,13 +1708,13 @@
         "hours": "09:00-21:00"
       },
       "2026-12-09": {
-        "crowd_pct": 66,
-        "forecast_pct": 66,
+        "crowd_pct": 65,
+        "forecast_pct": 65,
         "hours": "09:00-21:00"
       },
       "2026-12-10": {
-        "crowd_pct": 72,
-        "forecast_pct": 72,
+        "crowd_pct": 67,
+        "forecast_pct": 67,
         "hours": "09:00-21:00"
       },
       "2026-12-11": {
@@ -1723,13 +1723,13 @@
         "hours": "09:00-21:00"
       },
       "2026-12-12": {
-        "crowd_pct": 75,
-        "forecast_pct": 75,
+        "crowd_pct": 88,
+        "forecast_pct": 88,
         "hours": "09:00-21:00"
       },
       "2026-12-13": {
-        "crowd_pct": 84,
-        "forecast_pct": 84,
+        "crowd_pct": 80,
+        "forecast_pct": 80,
         "hours": "09:00-21:00"
       },
       "2026-12-14": {
@@ -2310,7 +2310,7 @@
         "hours": "09:00-21:00"
       },
       "2026-12-07": {
-        "crowd_pct": 85,
+        "crowd_pct": 44,
         "forecast_pct": 84,
         "hours": "09:00-21:00"
       },
@@ -2320,28 +2320,28 @@
         "hours": "09:00-21:00"
       },
       "2026-12-09": {
-        "crowd_pct": 71,
-        "forecast_pct": 71,
+        "crowd_pct": 70,
+        "forecast_pct": 70,
         "hours": "09:00-21:00"
       },
       "2026-12-10": {
-        "crowd_pct": 76,
-        "forecast_pct": 76,
+        "crowd_pct": 72,
+        "forecast_pct": 72,
         "hours": "09:00-21:00"
       },
       "2026-12-11": {
-        "crowd_pct": 83,
-        "forecast_pct": 83,
+        "crowd_pct": 82,
+        "forecast_pct": 82,
         "hours": "09:00-21:00"
       },
       "2026-12-12": {
-        "crowd_pct": 77,
-        "forecast_pct": 77,
+        "crowd_pct": 87,
+        "forecast_pct": 87,
         "hours": "09:00-21:00"
       },
       "2026-12-13": {
-        "crowd_pct": 82,
-        "forecast_pct": 82,
+        "crowd_pct": 79,
+        "forecast_pct": 79,
         "hours": "09:00-21:00"
       },
       "2026-12-14": {
@@ -2425,8 +2425,8 @@
         "hours": "09:00-21:00"
       },
       "2026-12-30": {
-        "crowd_pct": 87,
-        "forecast_pct": 87,
+        "crowd_pct": 88,
+        "forecast_pct": 88,
         "hours": "09:00-21:00"
       },
       "2026-12-31": {
@@ -2436,10 +2436,10 @@
       }
     }
   },
-  "crowd_fetched_at": "2026-12-07T10:55:17+09:00",
+  "crowd_fetched_at": "2026-12-08T15:46:12+09:00",
   "curve_meta": {
     "days_used": 97,
-    "generated_at": "2026-12-08T12:11:04+09:00",
+    "generated_at": "2026-12-08T15:46:13+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -4950,7 +4950,7 @@
         }
       }
     },
-    "generated_at": "2026-12-08T12:11:04+09:00",
+    "generated_at": "2026-12-08T15:46:12+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -5057,8 +5057,8 @@
         }
       },
       "crowd_pct": {
-        "tdl": 84,
-        "tds": 85
+        "tdl": 38,
+        "tds": 44
       },
       "date": "2026-12-07"
     },
@@ -5722,19 +5722,19 @@
     "last_polled_at": "2026-12-08T12:10:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-08T12:11:05+09:00",
+  "generated_at": "2026-12-08T15:46:13+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
-      "last_detail": "target=2026-12-08",
-      "last_run_at": "2026-12-07T23:08:43+09:00",
-      "last_success_at": "2026-12-07T23:08:43+09:00"
+      "last_detail": "target=2026-12-09",
+      "last_run_at": "2026-12-08T12:11:05+09:00",
+      "last_success_at": "2026-12-08T12:11:05+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
       "last_detail": "tdl=31日 tds=31日",
-      "last_run_at": "2026-12-07T10:55:17+09:00",
-      "last_success_at": "2026-12-07T10:55:17+09:00"
+      "last_run_at": "2026-12-08T15:46:12+09:00",
+      "last_success_at": "2026-12-08T15:46:12+09:00"
     },
     "dpa": {
       "consecutive_failures": 0,
@@ -5745,8 +5745,8 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数97 observed帯41",
-      "last_run_at": "2026-12-08T12:11:04+09:00",
-      "last_success_at": "2026-12-08T12:11:04+09:00"
+      "last_run_at": "2026-12-08T15:46:12+09:00",
+      "last_success_at": "2026-12-08T15:46:12+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
@@ -5776,8 +5776,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "97日分から 16施設 / 時間帯570枠",
-      "last_run_at": "2026-12-08T12:11:04+09:00",
-      "last_success_at": "2026-12-08T12:11:04+09:00"
+      "last_run_at": "2026-12-08T15:46:13+09:00",
+      "last_success_at": "2026-12-08T15:46:13+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
