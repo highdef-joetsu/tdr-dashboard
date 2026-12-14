@@ -38,19 +38,99 @@
         {
           "at": "2026-12-14T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T19:20:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-14T19:20:59+09:00",
+      "first_sold_out_at": "2026-12-14T19:20:59+09:00",
       "park": "tds",
       "price": 2000,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "frozen_journey": {
       "events": [
         {
           "at": "2026-12-14T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T10:45:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T11:10:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T11:15:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T12:10:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T12:15:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T13:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T13:10:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T14:10:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T14:25:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T15:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T15:10:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T16:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T16:25:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T17:10:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T17:35:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-14T18:10:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
         }
       ],
+      "final_sold_out_at": "2026-12-14T17:35:59+09:00",
+      "first_sold_out_at": "2026-12-14T10:45:59+09:00",
       "park": "tds",
       "price": 2500,
       "status_at_close": "on_sale"
@@ -70,11 +150,17 @@
         {
           "at": "2026-12-14T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T16:15:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-14T16:15:59+09:00",
+      "first_sold_out_at": "2026-12-14T16:15:59+09:00",
       "park": "tds",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "monsters_inc": {
       "events": [
@@ -136,33 +222,51 @@
         {
           "at": "2026-12-14T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T15:50:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-14T15:50:59+09:00",
+      "first_sold_out_at": "2026-12-14T15:50:59+09:00",
       "park": "tds",
       "price": 2500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "splash_mountain": {
       "events": [
         {
           "at": "2026-12-14T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T18:35:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-14T18:35:59+09:00",
+      "first_sold_out_at": "2026-12-14T18:35:59+09:00",
       "park": "tdl",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "tower_of_terror": {
       "events": [
         {
           "at": "2026-12-14T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-14T19:40:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-14T19:40:59+09:00",
+      "first_sold_out_at": "2026-12-14T19:40:59+09:00",
       "park": "tds",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "toy_story_mania": {
       "events": [
@@ -187,6 +291,6 @@
       "open": "2026-12-14T09:00:00+09:00"
     }
   },
-  "last_polled_at": "2026-12-14T08:05:59+09:00",
+  "last_polled_at": "2026-12-14T19:40:59+09:00",
   "source": "themeparks.wiki"
 }
