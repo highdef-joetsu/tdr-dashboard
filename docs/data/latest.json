@@ -1383,10 +1383,10 @@
       }
     }
   },
-  "crowd_fetched_at": "2026-12-15T23:59:14+09:00",
+  "crowd_fetched_at": "2026-12-16T18:13:01+09:00",
   "curve_meta": {
     "days_used": 105,
-    "generated_at": "2026-12-16T12:43:02+09:00",
+    "generated_at": "2026-12-16T18:13:01+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -1886,7 +1886,7 @@
         }
       }
     },
-    "generated_at": "2026-12-16T12:43:02+09:00",
+    "generated_at": "2026-12-16T18:13:01+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -2508,19 +2508,19 @@
     "last_polled_at": "2026-12-16T12:40:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-16T12:43:03+09:00",
+  "generated_at": "2026-12-16T18:13:02+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
-      "last_detail": "target=2026-12-16",
-      "last_run_at": "2026-12-15T23:59:15+09:00",
-      "last_success_at": "2026-12-15T23:59:15+09:00"
+      "last_detail": "target=2026-12-17",
+      "last_run_at": "2026-12-16T12:43:03+09:00",
+      "last_success_at": "2026-12-16T12:43:03+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
       "last_detail": "tdl=31日 tds=31日",
-      "last_run_at": "2026-12-15T23:59:14+09:00",
-      "last_success_at": "2026-12-15T23:59:14+09:00"
+      "last_run_at": "2026-12-16T18:13:01+09:00",
+      "last_success_at": "2026-12-16T18:13:01+09:00"
     },
     "dpa": {
       "consecutive_failures": 0,
@@ -2531,8 +2531,8 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数105 observed帯41",
-      "last_run_at": "2026-12-16T12:43:02+09:00",
-      "last_success_at": "2026-12-16T12:43:02+09:00"
+      "last_run_at": "2026-12-16T18:13:01+09:00",
+      "last_success_at": "2026-12-16T18:13:01+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
@@ -2562,8 +2562,8 @@
     "waitcurve": {
       "consecutive_failures": 0,
       "last_detail": "105日分から 16施設 / 時間帯582枠",
-      "last_run_at": "2026-12-16T12:43:02+09:00",
-      "last_success_at": "2026-12-16T12:43:02+09:00"
+      "last_run_at": "2026-12-16T18:13:01+09:00",
+      "last_success_at": "2026-12-16T18:13:01+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
