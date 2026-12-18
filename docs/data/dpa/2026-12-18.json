@@ -16,8 +16,28 @@
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T12:45:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-18T13:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T13:15:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-18T14:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
         }
       ],
+      "final_sold_out_at": "2026-12-18T13:15:59+09:00",
+      "first_sold_out_at": "2026-12-18T12:45:59+09:00",
       "park": "tdl",
       "price": 2500,
       "status_at_close": "on_sale"
@@ -38,22 +58,34 @@
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T13:15:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-18T13:15:59+09:00",
+      "first_sold_out_at": "2026-12-18T13:15:59+09:00",
       "park": "tds",
       "price": 2000,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "frozen_journey": {
       "events": [
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T09:40:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-18T09:40:59+09:00",
+      "first_sold_out_at": "2026-12-18T09:40:59+09:00",
       "park": "tds",
       "price": 2500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "haunted_mansion": {
       "events": [
@@ -70,11 +102,17 @@
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T10:55:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-18T10:55:59+09:00",
+      "first_sold_out_at": "2026-12-18T10:55:59+09:00",
       "park": "tds",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "monsters_inc": {
       "events": [
@@ -118,11 +156,16 @@
         {
           "at": "2026-12-18T08:35:59+09:00",
           "state": "FINISHED"
+        },
+        {
+          "at": "2026-12-18T09:30:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
         }
       ],
       "park": "tds",
       "price": 1500,
-      "status_at_close": "sold_out"
+      "status_at_close": "on_sale"
     },
     "rapunzel_lantern": {
       "events": [
@@ -140,11 +183,17 @@
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T10:25:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-18T10:25:59+09:00",
+      "first_sold_out_at": "2026-12-18T10:25:59+09:00",
       "park": "tds",
       "price": 2500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "splash_mountain": {
       "events": [
@@ -162,22 +211,34 @@
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T13:30:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-18T13:30:59+09:00",
+      "first_sold_out_at": "2026-12-18T13:30:59+09:00",
       "park": "tds",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "toy_story_mania": {
       "events": [
         {
           "at": "2026-12-18T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-18T13:15:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-18T13:15:59+09:00",
+      "first_sold_out_at": "2026-12-18T13:15:59+09:00",
       "park": "tds",
       "price": 2000,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     }
   },
   "date": "2026-12-18",
@@ -191,6 +252,6 @@
       "open": "2026-12-18T09:00:00+09:00"
     }
   },
-  "last_polled_at": "2026-12-18T08:50:59+09:00",
+  "last_polled_at": "2026-12-18T14:15:59+09:00",
   "source": "themeparks.wiki"
 }
