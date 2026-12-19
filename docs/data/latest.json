@@ -2458,8 +2458,8 @@
   },
   "crowd_fetched_at": "2026-12-19T08:44:38+09:00",
   "curve_meta": {
-    "days_used": 107,
-    "generated_at": "2026-12-19T08:44:39+09:00",
+    "days_used": 108,
+    "generated_at": "2026-12-19T09:28:12+09:00",
     "late_from_hour": null,
     "min_days": 3
   },
@@ -3051,12 +3051,12 @@
             },
             "9": {
               "best": {
-                "hour": 9,
+                "hour": 19,
                 "lastcall": false,
                 "minutes": 90
               },
               "minutes_left_to_buy": 380,
-              "reason": "これから並ぶと最短でも90分（9時台）。1分あたり約22円",
+              "reason": "これから並ぶと最短でも90分（19時台）。1分あたり約22円",
               "verdict": "worth",
               "yen_per_minute": 22
             }
@@ -3796,12 +3796,12 @@
               "best": {
                 "hour": 9,
                 "lastcall": false,
-                "minutes": 12
+                "minutes": 14
               },
               "minutes_left_to_buy": 660,
-              "reason": "9時台なら約12分で並べる",
+              "reason": "9時台なら約14分で並べる",
               "verdict": "skip",
-              "yen_per_minute": 125
+              "yen_per_minute": 107
             }
           },
           "price": 1500,
@@ -4382,12 +4382,12 @@
               "best": {
                 "hour": 9,
                 "lastcall": false,
-                "minutes": 62
+                "minutes": 65
               },
               "minutes_left_to_buy": 365,
-              "reason": "これから並ぶと最短でも62分（9時台）。1分あたり約24円",
+              "reason": "これから並ぶと最短でも65分（9時台）。1分あたり約23円",
               "verdict": "worth",
-              "yen_per_minute": 24
+              "yen_per_minute": 23
             }
           },
           "price": 1500,
@@ -4956,10 +4956,18 @@
         }
       }
     },
-    "generated_at": "2026-12-19T08:44:39+09:00",
+    "generated_at": "2026-12-19T09:28:12+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
+    {
+      "attractions": {},
+      "crowd_pct": {
+        "tdl": 91,
+        "tds": 90
+      },
+      "date": "2026-12-19"
+    },
     {
       "attractions": {
         "baymax": {
@@ -5358,105 +5366,207 @@
         "tds": 84
       },
       "date": "2026-12-13"
-    },
-    {
-      "attractions": {
-        "baymax": {
-          "final_sold_out_at": "2026-12-12T12:55:59+09:00",
-          "first_sold_out_at": "2026-12-12T10:45:59+09:00",
-          "resale": true
-        },
-        "beauty_and_the_beast": {
-          "final_sold_out_at": "2026-12-12T12:00:59+09:00",
-          "first_sold_out_at": "2026-12-12T12:00:59+09:00",
-          "resale": false
-        },
-        "big_thunder": {
-          "final_sold_out_at": "2026-12-12T15:15:59+09:00",
-          "first_sold_out_at": "2026-12-12T15:15:59+09:00",
-          "resale": false
-        },
-        "center_of_the_earth": {
-          "final_sold_out_at": "2026-12-12T12:20:59+09:00",
-          "first_sold_out_at": "2026-12-12T12:20:59+09:00",
-          "resale": false
-        },
-        "frozen_journey": {
-          "final_sold_out_at": "2026-12-12T18:15:59+09:00",
-          "first_sold_out_at": "2026-12-12T09:25:59+09:00",
-          "resale": true
-        },
-        "haunted_mansion": {
-          "final_sold_out_at": "2026-12-12T16:20:59+09:00",
-          "first_sold_out_at": "2026-12-12T16:20:59+09:00",
-          "resale": false
-        },
-        "indiana_jones": {
-          "final_sold_out_at": "2026-12-12T09:55:59+09:00",
-          "first_sold_out_at": "2026-12-12T09:55:59+09:00",
-          "resale": false
-        },
-        "monsters_inc": {
-          "final_sold_out_at": "2026-12-12T16:55:59+09:00",
-          "first_sold_out_at": "2026-12-12T16:55:59+09:00",
-          "resale": false
-        },
-        "peter_pan": {
-          "final_sold_out_at": "2026-12-12T20:00:59+09:00",
-          "first_sold_out_at": "2026-12-12T20:00:59+09:00",
-          "resale": false
-        },
-        "pooh": {
-          "final_sold_out_at": "2026-12-12T13:50:59+09:00",
-          "first_sold_out_at": "2026-12-12T13:50:59+09:00",
-          "resale": false
-        },
-        "raging_spirits": {
-          "final_sold_out_at": "2026-12-12T19:40:59+09:00",
-          "first_sold_out_at": "2026-12-12T19:40:59+09:00",
-          "resale": false
-        },
-        "rapunzel_lantern": {
-          "final_sold_out_at": "2026-12-12T20:00:59+09:00",
-          "first_sold_out_at": "2026-12-12T20:00:59+09:00",
-          "resale": false
-        },
-        "soaring": {
-          "final_sold_out_at": "2026-12-12T09:50:59+09:00",
-          "first_sold_out_at": "2026-12-12T09:50:59+09:00",
-          "resale": false
-        },
-        "splash_mountain": {
-          "final_sold_out_at": "2026-12-12T15:45:59+09:00",
-          "first_sold_out_at": "2026-12-12T15:45:59+09:00",
-          "resale": false
-        },
-        "tower_of_terror": {
-          "final_sold_out_at": "2026-12-12T13:25:59+09:00",
-          "first_sold_out_at": "2026-12-12T13:25:59+09:00",
-          "resale": false
-        },
-        "toy_story_mania": {
-          "final_sold_out_at": "2026-12-12T12:25:59+09:00",
-          "first_sold_out_at": "2026-12-12T10:20:59+09:00",
-          "resale": true
-        }
-      },
-      "crowd_pct": {
-        "tdl": 94,
-        "tds": 95
-      },
-      "date": "2026-12-12"
     }
   ],
-  "dpa_today": null,
-  "generated_at": "2026-12-19T08:44:40+09:00",
+  "dpa_today": {
+    "attractions": {
+      "baymax": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "beauty_and_the_beast": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "price": 2500,
+        "status_at_close": "on_sale"
+      },
+      "big_thunder": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "center_of_the_earth": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 2000,
+        "status_at_close": "on_sale"
+      },
+      "frozen_journey": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 2500,
+        "status_at_close": "on_sale"
+      },
+      "haunted_mansion": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "status_at_close": "on_sale"
+      },
+      "indiana_jones": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "monsters_inc": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "price": 1000,
+        "status_at_close": "on_sale"
+      },
+      "peter_pan": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 2000,
+        "status_at_close": "on_sale"
+      },
+      "pooh": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "raging_spirits": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "rapunzel_lantern": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 2000,
+        "status_at_close": "on_sale"
+      },
+      "soaring": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 2500,
+        "status_at_close": "on_sale"
+      },
+      "splash_mountain": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tdl",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "tower_of_terror": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 1500,
+        "status_at_close": "on_sale"
+      },
+      "toy_story_mania": {
+        "events": [
+          {
+            "at": "2026-12-19T08:00:59+09:00",
+            "state": "AVAILABLE"
+          }
+        ],
+        "park": "tds",
+        "price": 2000,
+        "status_at_close": "on_sale"
+      }
+    },
+    "date": "2026-12-19",
+    "hours": {
+      "tdl": {
+        "close": "2026-12-19T21:00:00+09:00",
+        "open": "2026-12-19T09:00:00+09:00"
+      },
+      "tds": {
+        "close": "2026-12-19T21:00:00+09:00",
+        "open": "2026-12-19T09:00:00+09:00"
+      }
+    },
+    "last_polled_at": "2026-12-19T09:25:59+09:00",
+    "source": "themeparks.wiki"
+  },
+  "generated_at": "2026-12-19T09:28:13+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-20",
-      "last_run_at": "2026-12-19T06:08:08+09:00",
-      "last_success_at": "2026-12-19T06:08:08+09:00"
+      "last_run_at": "2026-12-19T08:44:40+09:00",
+      "last_success_at": "2026-12-19T08:44:40+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -5472,16 +5582,16 @@
     },
     "estimates": {
       "consecutive_failures": 0,
-      "last_detail": "実績日数107 observed帯41",
-      "last_run_at": "2026-12-19T08:44:39+09:00",
-      "last_success_at": "2026-12-19T08:44:39+09:00"
+      "last_detail": "実績日数108 observed帯41",
+      "last_run_at": "2026-12-19T09:28:12+09:00",
+      "last_success_at": "2026-12-19T09:28:12+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
-      "last_detail": "2026-12-19 サンプル0件（営業時間外か、Worker がまだ動いていない）",
+      "last_detail": "2026-12-19 待ち36件 DPA18件 から再構成",
       "last_failure_at": "2026-09-04T08:06:01+09:00",
-      "last_run_at": "2026-12-19T06:08:07+09:00",
-      "last_success_at": "2026-12-19T06:08:07+09:00"
+      "last_run_at": "2026-12-19T09:28:11+09:00",
+      "last_success_at": "2026-12-19T09:28:11+09:00"
     },
     "official": {
       "consecutive_failures": 0,
@@ -5503,9 +5613,9 @@
     },
     "waitcurve": {
       "consecutive_failures": 0,
-      "last_detail": "107日分から 16施設 / 時間帯582枠",
-      "last_run_at": "2026-12-19T08:44:39+09:00",
-      "last_success_at": "2026-12-19T08:44:39+09:00"
+      "last_detail": "108日分から 16施設 / 時間帯582枠",
+      "last_run_at": "2026-12-19T09:28:12+09:00",
+      "last_success_at": "2026-12-19T09:28:12+09:00"
     }
   },
   "live_endpoint": "https://tdr-collector.highdef-joetsu.workers.dev/live",
@@ -6090,7 +6200,7 @@
         "18": 120,
         "19": 90,
         "20": 60,
-        "9": 90
+        "9": 92
       },
       "frozen_journey": {
         "10": 180,
@@ -6119,7 +6229,7 @@
         "19": 40,
         "20": 32,
         "21": 20,
-        "9": 58
+        "9": 60
       },
       "peter_pan": {
         "10": 70,
@@ -6164,7 +6274,7 @@
         "19": 40,
         "20": 30,
         "21": 5,
-        "9": 12
+        "9": 14
       },
       "rapunzel_lantern": {
         "10": 85,
@@ -6222,7 +6332,7 @@
         "18": 120,
         "19": 100,
         "20": 70,
-        "9": 62
+        "9": 65
       },
       "toy_story_mania": {
         "10": 140,
@@ -6237,7 +6347,7 @@
         "19": 80,
         "20": 60,
         "21": 22,
-        "9": 125
+        "9": 130
       }
     },
     "2026-12-20": {
@@ -6298,7 +6408,7 @@
         "18": 120,
         "19": 90,
         "20": 60,
-        "9": 90
+        "9": 92
       },
       "frozen_journey": {
         "10": 180,
@@ -6327,7 +6437,7 @@
         "19": 40,
         "20": 32,
         "21": 20,
-        "9": 58
+        "9": 60
       },
       "peter_pan": {
         "10": 70,
@@ -6372,7 +6482,7 @@
         "19": 40,
         "20": 30,
         "21": 5,
-        "9": 12
+        "9": 14
       },
       "rapunzel_lantern": {
         "10": 85,
@@ -6430,7 +6540,7 @@
         "18": 120,
         "19": 100,
         "20": 70,
-        "9": 62
+        "9": 65
       },
       "toy_story_mania": {
         "10": 140,
@@ -6445,10 +6555,108 @@
         "19": 80,
         "20": 60,
         "21": 22,
-        "9": 125
+        "9": 130
       }
     }
   },
-  "waits": {},
-  "waits_fetched_at": null
+  "waits": {
+    "tdl": {
+      "daily_max": {
+        "baymax": {
+          "at": "2026-12-19T09:10:59+09:00",
+          "minutes": 120
+        },
+        "beauty_and_the_beast": {
+          "at": "2026-12-19T09:10:59+09:00",
+          "minutes": 160
+        },
+        "big_thunder": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 100
+        },
+        "haunted_mansion": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 60
+        },
+        "monsters_inc": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 80
+        },
+        "splash_mountain": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 90
+        }
+      },
+      "last": {
+        "at": "2026-12-19T09:25:59+09:00",
+        "closed": [
+          "pooh"
+        ],
+        "waits": {
+          "baymax": 120,
+          "beauty_and_the_beast": 160,
+          "big_thunder": 100,
+          "haunted_mansion": 60,
+          "monsters_inc": 80,
+          "splash_mountain": 90
+        }
+      }
+    },
+    "tds": {
+      "daily_max": {
+        "center_of_the_earth": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 140
+        },
+        "frozen_journey": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 200
+        },
+        "indiana_jones": {
+          "at": "2026-12-19T09:05:59+09:00",
+          "minutes": 160
+        },
+        "peter_pan": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 50
+        },
+        "raging_spirits": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 50
+        },
+        "rapunzel_lantern": {
+          "at": "2026-12-19T09:20:59+09:00",
+          "minutes": 40
+        },
+        "soaring": {
+          "at": "2026-12-19T09:05:59+09:00",
+          "minutes": 180
+        },
+        "tower_of_terror": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 80
+        },
+        "toy_story_mania": {
+          "at": "2026-12-19T09:25:59+09:00",
+          "minutes": 180
+        }
+      },
+      "last": {
+        "at": "2026-12-19T09:25:59+09:00",
+        "closed": [],
+        "waits": {
+          "center_of_the_earth": 140,
+          "frozen_journey": 200,
+          "indiana_jones": 160,
+          "peter_pan": 50,
+          "raging_spirits": 50,
+          "rapunzel_lantern": 40,
+          "soaring": 160,
+          "tower_of_terror": 80,
+          "toy_story_mania": 180
+        }
+      }
+    }
+  },
+  "waits_fetched_at": "2026-12-19T09:25:59+09:00"
 }
