@@ -155,6 +155,16 @@
         "label": "チケット販売状況",
         "park": "tds"
       }
+    ],
+    "2026-12-29": [
+      {
+        "after": "残りわずか",
+        "at": "2026-12-28T21:16:58+09:00",
+        "before": "販売中",
+        "kind": "ticket_status",
+        "label": "チケット販売状況",
+        "park": "tds"
+      }
     ]
   },
   "closures": {
@@ -7132,7 +7142,7 @@
         }
       }
     },
-    "generated_at": "2026-12-28T15:50:09+09:00",
+    "generated_at": "2026-12-28T21:19:07+09:00",
     "min_samples": 3
   },
   "dpa_recent": [
@@ -8007,13 +8017,13 @@
     "last_polled_at": "2026-12-28T15:45:59+09:00",
     "source": "themeparks.wiki"
   },
-  "generated_at": "2026-12-28T15:50:10+09:00",
+  "generated_at": "2026-12-28T21:19:08+09:00",
   "health": {
     "build_latest": {
       "consecutive_failures": 0,
       "last_detail": "target=2026-12-29",
-      "last_run_at": "2026-12-28T10:36:21+09:00",
-      "last_success_at": "2026-12-28T10:36:21+09:00"
+      "last_run_at": "2026-12-28T15:50:10+09:00",
+      "last_success_at": "2026-12-28T15:50:10+09:00"
     },
     "crowd_calendar": {
       "consecutive_failures": 0,
@@ -8030,8 +8040,8 @@
     "estimates": {
       "consecutive_failures": 0,
       "last_detail": "実績日数117 observed帯41",
-      "last_run_at": "2026-12-28T15:50:09+09:00",
-      "last_success_at": "2026-12-28T15:50:09+09:00"
+      "last_run_at": "2026-12-28T21:19:07+09:00",
+      "last_success_at": "2026-12-28T21:19:07+09:00"
     },
     "ingest": {
       "consecutive_failures": 0,
@@ -8043,8 +8053,8 @@
     "official": {
       "consecutive_failures": 0,
       "last_detail": "2日分 変更1件 (2026-12-28, 2026-12-29)",
-      "last_run_at": "2026-12-28T10:36:21+09:00",
-      "last_success_at": "2026-12-28T10:36:21+09:00"
+      "last_run_at": "2026-12-28T21:19:07+09:00",
+      "last_success_at": "2026-12-28T21:19:07+09:00"
     },
     "rollup": {
       "consecutive_failures": 0,
@@ -8069,7 +8079,346 @@
   "official": {
     "2026-12-28": {
       "date": "2026-12-28",
-      "fetched_at": "2026-12-28T10:34:13+09:00",
+      "fetched_at": "2026-12-28T21:16:58+09:00",
+      "parks": {
+        "tdl": {
+          "greetings": [
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "メインストリート・ハウス前（キャラクターグリーティング）",
+              "reservation_only": false,
+              "times": [
+                "9:20 - 11:20",
+                "12:40 - 14:20"
+              ],
+              "url": "/tdl/greeting/detail/908/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ウッドチャック・グリーティングトレイル（ドナルド）",
+              "reservation_only": false,
+              "times": [
+                "9:00 - 19:15"
+              ],
+              "url": "/tdl/greeting/detail/916/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ウッドチャック・グリーティングトレイル（デイジー）",
+              "reservation_only": false,
+              "times": [
+                "9:00 - 19:15"
+              ],
+              "url": "/tdl/greeting/detail/917/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ミッキーの家とミート・ミッキー",
+              "reservation_only": false,
+              "times": [
+                "9:00 - 21:00"
+              ],
+              "url": "/tdl/greeting/detail/909/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ミニーのスタイルスタジオ",
+              "reservation_only": false,
+              "times": [
+                "9:00 - 21:00"
+              ],
+              "url": "/tdl/greeting/detail/890/"
+            }
+          ],
+          "hours": {
+            "close": "21:00",
+            "open": "09:00"
+          },
+          "shows": [
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": false,
+              "name": "ディズニー・ハーモニー・イン・カラー",
+              "reservation_only": false,
+              "times": [
+                "14:15"
+              ],
+              "url": "/tdl/show/detail/7000/"
+            },
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": false,
+              "name": "東京ディズニーランド・エレクトリカルパレード・ドリームライツ",
+              "reservation_only": false,
+              "times": [
+                "19:00"
+              ],
+              "url": "/tdl/show/detail/913/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ニューデイ、ニュードリームス",
+              "reservation_only": false,
+              "times": [
+                "20:30"
+              ],
+              "url": "/tdl/show/detail/7802/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": true,
+              "name": "ジャンボリミッキー！レッツ・ダンス！",
+              "reservation_only": false,
+              "times": [
+                "12:30",
+                "13:45",
+                "15:00",
+                "16:50",
+                "18:05"
+              ],
+              "url": "/tdl/show/detail/985/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ミッキーのレインボー・ルアウ",
+              "reservation_only": true,
+              "times": [],
+              "url": "/tdl/show/detail/970/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ザ・ダイヤモンド・バラエティマスター",
+              "reservation_only": true,
+              "times": [],
+              "url": "/tdl/show/detail/7200/"
+            },
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": true,
+              "name": "ミッキーのマジカルミュージックワールド",
+              "reservation_only": false,
+              "times": [
+                "10:50",
+                "12:15",
+                "13:40",
+                "15:45",
+                "17:10"
+              ],
+              "url": "/tdl/show/detail/895/"
+            },
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": true,
+              "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
+              "reservation_only": false,
+              "times": [
+                "12:10",
+                "13:35",
+                "15:00",
+                "17:05",
+                "18:30"
+              ],
+              "url": "/tdl/show/detail/7204/"
+            }
+          ],
+          "ticket": {
+            "adult_1day": null,
+            "status": null
+          }
+        },
+        "tds": {
+          "greetings": [
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ヴィレッジ・グリーティングプレイス",
+              "reservation_only": false,
+              "times": [
+                "9:30 - 20:00"
+              ],
+              "url": "/tds/greeting/detail/905/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "“サルードス・アミーゴス！”グリーティングドック",
+              "reservation_only": false,
+              "times": [
+                "9:30 - 20:00"
+              ],
+              "url": "/tds/greeting/detail/904/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
+              "reservation_only": false,
+              "times": [
+                "9:30 - 20:00"
+              ],
+              "url": "/tds/greeting/detail/901/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
+              "reservation_only": false,
+              "times": [
+                "9:30 - 20:00"
+              ],
+              "url": "/tds/greeting/detail/902/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
+              "reservation_only": false,
+              "times": [
+                "9:30 - 20:00"
+              ],
+              "url": "/tds/greeting/detail/903/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
+              "reservation_only": false,
+              "times": [
+                "9:00 - 11:00",
+                "12:05 - 13:35"
+              ],
+              "url": "/tds/greeting/detail/921/"
+            }
+          ],
+          "hours": {
+            "close": "21:00",
+            "open": "09:00"
+          },
+          "shows": [
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ニューデイ、ニュードリームス",
+              "reservation_only": false,
+              "times": [
+                "20:30"
+              ],
+              "url": "/tds/show/detail/7803/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "スパークリング・ジュビリー・セレブレーション",
+              "reservation_only": false,
+              "times": [
+                "11:15",
+                "13:45",
+                "15:45"
+              ],
+              "url": "/tds/show/detail/7404/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "【環境演出】スパークリング・ジュビリー・ナイト",
+              "reservation_only": false,
+              "times": [
+                "20:15",
+                "20:55"
+              ],
+              "url": "/tds/show/detail/7405/"
+            },
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": false,
+              "name": "ビリーヴ！～シー・オブ・ドリームス～",
+              "reservation_only": false,
+              "times": [
+                "19:30"
+              ],
+              "url": "/tds/show/detail/967/"
+            },
+            {
+              "changed": false,
+              "dpa": false,
+              "entry": false,
+              "name": "ダッフィー＆フレンズのワンダフル・フレンドシップ",
+              "reservation_only": true,
+              "times": [],
+              "url": "/tds/show/detail/7601/"
+            },
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": true,
+              "name": "ダンス・ザ・グローブ！",
+              "reservation_only": false,
+              "times": [
+                "12:50",
+                "14:35",
+                "16:55",
+                "18:40"
+              ],
+              "url": "/tds/show/detail/7604/"
+            },
+            {
+              "changed": false,
+              "dpa": true,
+              "entry": true,
+              "name": "ドリームス・テイク・フライト",
+              "reservation_only": false,
+              "times": [
+                "11:00",
+                "12:25",
+                "13:50",
+                "15:55",
+                "17:20"
+              ],
+              "url": "/tds/show/detail/7602/"
+            }
+          ],
+          "ticket": {
+            "adult_1day": null,
+            "status": null
+          }
+        }
+      },
+      "source": "tokyodisneyresort.jp"
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "fetched_at": "2026-12-28T21:16:58+09:00",
       "parks": {
         "tdl": {
           "greetings": [
@@ -8401,345 +8750,6 @@
           "ticket": {
             "adult_1day": 11900,
             "status": "残りわずか"
-          }
-        }
-      },
-      "source": "tokyodisneyresort.jp"
-    },
-    "2026-12-29": {
-      "date": "2026-12-29",
-      "fetched_at": "2026-12-28T10:34:13+09:00",
-      "parks": {
-        "tdl": {
-          "greetings": [
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "メインストリート・ハウス前（キャラクターグリーティング）",
-              "reservation_only": false,
-              "times": [
-                "9:20 - 11:20",
-                "12:40 - 14:20"
-              ],
-              "url": "/tdl/greeting/detail/908/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ウッドチャック・グリーティングトレイル（ドナルド）",
-              "reservation_only": false,
-              "times": [
-                "9:00 - 19:15"
-              ],
-              "url": "/tdl/greeting/detail/916/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ウッドチャック・グリーティングトレイル（デイジー）",
-              "reservation_only": false,
-              "times": [
-                "9:00 - 19:15"
-              ],
-              "url": "/tdl/greeting/detail/917/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ミッキーの家とミート・ミッキー",
-              "reservation_only": false,
-              "times": [
-                "9:00 - 21:00"
-              ],
-              "url": "/tdl/greeting/detail/909/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ミニーのスタイルスタジオ",
-              "reservation_only": false,
-              "times": [
-                "9:00 - 21:00"
-              ],
-              "url": "/tdl/greeting/detail/890/"
-            }
-          ],
-          "hours": {
-            "close": "21:00",
-            "open": "09:00"
-          },
-          "shows": [
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": false,
-              "name": "ディズニー・ハーモニー・イン・カラー",
-              "reservation_only": false,
-              "times": [
-                "14:15"
-              ],
-              "url": "/tdl/show/detail/7000/"
-            },
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": false,
-              "name": "東京ディズニーランド・エレクトリカルパレード・ドリームライツ",
-              "reservation_only": false,
-              "times": [
-                "19:00"
-              ],
-              "url": "/tdl/show/detail/913/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ニューデイ、ニュードリームス",
-              "reservation_only": false,
-              "times": [
-                "20:30"
-              ],
-              "url": "/tdl/show/detail/7802/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": true,
-              "name": "ジャンボリミッキー！レッツ・ダンス！",
-              "reservation_only": false,
-              "times": [
-                "12:30",
-                "13:45",
-                "15:00",
-                "16:50",
-                "18:05"
-              ],
-              "url": "/tdl/show/detail/985/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ミッキーのレインボー・ルアウ",
-              "reservation_only": true,
-              "times": [],
-              "url": "/tdl/show/detail/970/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ザ・ダイヤモンド・バラエティマスター",
-              "reservation_only": true,
-              "times": [],
-              "url": "/tdl/show/detail/7200/"
-            },
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": true,
-              "name": "ミッキーのマジカルミュージックワールド",
-              "reservation_only": false,
-              "times": [
-                "10:50",
-                "12:15",
-                "13:40",
-                "15:45",
-                "17:10"
-              ],
-              "url": "/tdl/show/detail/895/"
-            },
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": true,
-              "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
-              "reservation_only": false,
-              "times": [
-                "12:10",
-                "13:35",
-                "15:00",
-                "17:05",
-                "18:30"
-              ],
-              "url": "/tdl/show/detail/7204/"
-            }
-          ],
-          "ticket": {
-            "adult_1day": 11900,
-            "status": "販売中"
-          }
-        },
-        "tds": {
-          "greetings": [
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ヴィレッジ・グリーティングプレイス",
-              "reservation_only": false,
-              "times": [
-                "9:30 - 20:00"
-              ],
-              "url": "/tds/greeting/detail/905/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "“サルードス・アミーゴス！”グリーティングドック",
-              "reservation_only": false,
-              "times": [
-                "9:30 - 20:00"
-              ],
-              "url": "/tds/greeting/detail/904/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
-              "reservation_only": false,
-              "times": [
-                "9:30 - 20:00"
-              ],
-              "url": "/tds/greeting/detail/901/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
-              "reservation_only": false,
-              "times": [
-                "9:30 - 20:00"
-              ],
-              "url": "/tds/greeting/detail/902/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
-              "reservation_only": false,
-              "times": [
-                "9:30 - 20:00"
-              ],
-              "url": "/tds/greeting/detail/903/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
-              "reservation_only": false,
-              "times": [
-                "9:00 - 11:00",
-                "12:05 - 13:35"
-              ],
-              "url": "/tds/greeting/detail/921/"
-            }
-          ],
-          "hours": {
-            "close": "21:00",
-            "open": "09:00"
-          },
-          "shows": [
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ニューデイ、ニュードリームス",
-              "reservation_only": false,
-              "times": [
-                "20:30"
-              ],
-              "url": "/tds/show/detail/7803/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "スパークリング・ジュビリー・セレブレーション",
-              "reservation_only": false,
-              "times": [
-                "11:15",
-                "13:45",
-                "15:45"
-              ],
-              "url": "/tds/show/detail/7404/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "【環境演出】スパークリング・ジュビリー・ナイト",
-              "reservation_only": false,
-              "times": [
-                "20:15",
-                "20:55"
-              ],
-              "url": "/tds/show/detail/7405/"
-            },
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": false,
-              "name": "ビリーヴ！～シー・オブ・ドリームス～",
-              "reservation_only": false,
-              "times": [
-                "19:30"
-              ],
-              "url": "/tds/show/detail/967/"
-            },
-            {
-              "changed": false,
-              "dpa": false,
-              "entry": false,
-              "name": "ダッフィー＆フレンズのワンダフル・フレンドシップ",
-              "reservation_only": true,
-              "times": [],
-              "url": "/tds/show/detail/7601/"
-            },
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": true,
-              "name": "ダンス・ザ・グローブ！",
-              "reservation_only": false,
-              "times": [
-                "12:50",
-                "14:35",
-                "16:55",
-                "18:40"
-              ],
-              "url": "/tds/show/detail/7604/"
-            },
-            {
-              "changed": false,
-              "dpa": true,
-              "entry": true,
-              "name": "ドリームス・テイク・フライト",
-              "reservation_only": false,
-              "times": [
-                "11:00",
-                "12:25",
-                "13:50",
-                "15:55",
-                "17:20"
-              ],
-              "url": "/tds/show/detail/7602/"
-            }
-          ],
-          "ticket": {
-            "adult_1day": 11900,
-            "status": "販売中"
           }
         }
       },
