@@ -162,10 +162,16 @@
         {
           "at": "2026-12-29T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-29T19:30:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-29T19:30:59+09:00",
+      "first_sold_out_at": "2026-12-29T19:30:59+09:00",
       "park": "tdl",
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "indiana_jones": {
       "events": [
@@ -215,11 +221,17 @@
         {
           "at": "2026-12-29T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2026-12-29T17:50:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2026-12-29T17:50:59+09:00",
+      "first_sold_out_at": "2026-12-29T17:50:59+09:00",
       "park": "tds",
       "price": 2000,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "pooh": {
       "events": [
@@ -370,6 +382,6 @@
       "open": "2026-12-29T09:00:00+09:00"
     }
   },
-  "last_polled_at": "2026-12-29T17:20:59+09:00",
+  "last_polled_at": "2026-12-29T21:55:59+09:00",
   "source": "themeparks.wiki"
 }
