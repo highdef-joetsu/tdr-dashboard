@@ -14,9 +14,6 @@ const VERDICT = {
   depends: ['滞在計画次第', 'b-warn'], sold_out: ['売切の見込み', 'b-warn'],
   contested: ['枠の取り合い', 'b-warn'], insufficient: ['データ不足', ''],
 };
-// アトラクションのDPAは、購入から60分後または利用開始時刻のいずれか早い時刻まで
-// 次を買えない（公式FAQ）。だから同じ時刻に推せるのは常に1つで、選ぶには施設を
-// 横断して比べる必要がある。この横断だけは画面側の仕事。
 const DPA_REBUY_MINUTES = 60;
 const SOON_MINUTES = 90;   // 売切目安までこれ以下なら「先に取る」側に回す
 const CHANGE_JA = {
@@ -29,11 +26,8 @@ const CHANGE_JA = {
 
 let parkMode = 'both';
 let currentDate = null;
-// DPA判定の基準時刻。null は自動（今日なら現在時刻、他の日は開園時刻）。
 let dpaHour = null;
 let data = null;
-// Worker が5分ごとに取っている最新値。GitHub 経由の取り込みは遅れるので、
-// 「現在」だけはここから直接読む。取れなくても repo のデータで動く。
 let live = null;
 
 const PARKS_ = () => (parkMode === 'both' ? ALL_PARKS : ALL_PARKS.filter((p) => p[0] === parkMode));
@@ -52,7 +46,6 @@ function fmtClock(iso) {
   const d = new Date(iso);
   return isNaN(d) ? null : `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 }
-/** 取得時刻。今日でなければ日付も付ける（時刻だけだと前日の値を今の値と読む）。 */
 function fmtStamp(iso) {
   const t = fmtClock(iso);
   if (!t) return null;
@@ -98,9 +91,6 @@ async function loadLive(d) {
     const r = await fetch(d.live_endpoint, { cache: 'no-store' });
     if (!r.ok) return null;
     const j = await r.json();
-    // Worker は 22:00〜翌8:00 は取得しないので、朝いちばんに前夜の値が返る。
-    // 日付が今日でなければ「現在」として使わない（時刻だけ見せると前夜の値を
-    // 今の値と読み違える）。
     if (!j || !j.at || (j.date && d.dates && j.date !== d.dates.today)) return null;
     return j;
   } catch (e) {
@@ -108,7 +98,6 @@ async function loadLive(d) {
   }
 }
 
-/** /live の生値を内部キーに対応付ける。対応表は latest.json 側が持っている。 */
 function liveWaits(d) {
   if (!live) return null;
   const byId = {};
@@ -140,7 +129,6 @@ function liveDpa(d) {
   return out;
 }
 
-// ---------- スパークライン（単系列。識別は行の見出しとパークタグが担う） ----------
 const SPARK = { w: 300, h: 62, padT: 14, padB: 16, padX: 8, hue: '#3F456F' };
 
 function sparkline(curve) {
@@ -304,7 +292,6 @@ function keyPoints(d, date, official, closures) {
       }
     }
   }
-  // いま買うならどれか。DPAは60分に1つしか買えないので、挙げるのも1つ。
   const rk = dpaRanking(d, date);
   if (rk && rk.pick) {
     out.push({ mark: 'good', html: [
@@ -396,14 +383,8 @@ function renderParkStat(d, date, official) {
 
 // ---------- 鮮度 ----------
 function renderFreshness(d, official) {
-  // 取得の間隔は情報源ごとに違う。ひとつの閾値で測ると、1日2回しか見に行かない
-  // 公式サイトと毎日1回の混雑カレンダーが毎日「古い」と鳴り、警告が意味を失う。
-  // 各行に「この間隔までは正常」を持たせ、それを超えたときだけ鳴らす。
   const rows = [
     ['最新値（Worker）', live ? live.at : null, 30],
-    // 公式サイトの行は「この日のデータ」ではなく「収集そのもの」の鮮度を見る。
-    // 取得対象は今日・明日・来園日の3日だけで、それ以外の日は official が null に
-    // なる。日付側を見ると、収集が成功していても「公式サイトが古い」と鳴る。
     ['公式サイト', ((d.health || {}).official || {}).last_success_at, 20 * 60],
     ['待ち時間', d.waits_fetched_at, 60],
     ['DPA', (d.dpa_today || {}).last_polled_at, 60],
@@ -453,8 +434,6 @@ function renderChanges(d, date, fetched) {
   const frag = document.createDocumentFragment();
   frag.appendChild(el('h2', null, 'この日の変更'));
   if (!rows.length) {
-    // 差分が空である理由は2つある。「取得したが変わっていない」と
-    // 「そもそも取得していない」で、後者を「変更なし」と書くと嘘になる。
     frag.appendChild(el('p', 'note', fetched
       ? '前回の取得から変更はありません。公式サイトは現在の状態しか出さないので、ここは蓄積した過去との差分です。'
       : 'この日は公式サイトを取得していないので、差分がありません。取得するのは今日・明日・来園予定日の3日分です。'));
@@ -501,7 +480,6 @@ function renderShows(official, date) {
     head.appendChild(el('h3', null, name));
     card.appendChild(head);
     if (!shows.length) {
-      // 公演が無いのか、そのパークのページを取れなかったのかを混ぜない。
       const why = entry.note === 'not_published' ? '未掲載'
         : entry.note === 'fetch_failed' ? 'このパークの公式ページを取得できていません。掲載が無いのではなく、取れていません。'
           : '公演の掲載がありません。';
@@ -563,8 +541,6 @@ function renderClosures(closures, date, scheduleOnly, official) {
     head.appendChild(parkTag(pk));
     head.appendChild(el('h3', null, `${name}　${total}件`));
     card.appendChild(head);
-    // 取得できなかったパークは「当日限りの休止」が丸ごと落ちる。件数0を
-    // 「休止なし」と読ませると、休止中の施設を目当てに行くことになる。
     if ((((official || {}).parks || {})[pk] || {}).note === 'fetch_failed') {
       card.appendChild(el('div', 'cardBody')).appendChild(el('p', 'note',
         'このパークの公式ページを取得できていないので、当日限りの休止は含まれていません。下は期間が決まっている長期休止だけです。'));
@@ -620,8 +596,6 @@ function renderClosures(closures, date, scheduleOnly, official) {
 
 // ---------- DPA ----------
 function dpaBaseHour(d, date, hours) {
-  // 判定の基準時刻。今日を見ているなら「今」、それ以外の日は開園時刻から。
-  // 手で選び直したらそれを使う（来園日の計画を時刻ごとに見るため）。
   const span = hours.tdl || hours.tds;
   if (!span) return null;
   const [openH, closeH] = span;
@@ -649,8 +623,6 @@ function dpaRow(x, d) {
   return item;
 }
 
-// 施設を横断して「いま買うならどれか」まで決める。要点欄とDPA欄が別々に順位を
-// 付けると食い違うので、順位付けはここ1箇所だけにする。
 function dpaRanking(d, date) {
   const day = (d.dpa_advice || {})[date];
   if (!day) return { reason: 'no_day' };
@@ -668,8 +640,6 @@ function dpaRanking(d, date) {
       return { a, e, r, verdict: r ? r.verdict : 'insufficient' };
     });
 
-  // 閉園前の1時間で並べるのは1施設だけ。その枠を根拠に「買わなくていい」と
-  // 言えるのは最短の1つで、残りは根拠を他に取られている。
   const contested = rows.filter((x) => x.verdict === 'skip' && (x.r.best || {}).lastcall);
   if (contested.length > 1) {
     contested.sort((x, y) => x.r.best.minutes - y.r.best.minutes
@@ -677,7 +647,6 @@ function dpaRanking(d, date) {
     for (const x of contested.slice(1)) x.verdict = 'contested';
   }
 
-  // 買えるのは60分に1つ。売切目安が近いものを先に取り、同条件なら1分あたりが安い順。
   const soon = (x) => (x.r.minutes_left_to_buy != null && x.r.minutes_left_to_buy <= SOON_MINUTES ? 0 : 1);
   const worth = rows.filter((x) => x.verdict === 'worth');
   worth.sort((x, y) => soon(x) - soon(y)
@@ -851,9 +820,6 @@ function renderWaits(d) {
     const max = p.daily_max || {};
     const last = lw ? lw.waits : ((p.last || {}).waits || {});
     const closed = lw ? (lw.closed[pk] || []) : ((p.last || {}).closed || []);
-    // 当日最大は取り込み済み（最大20分遅れ）、現在は /live（5分遅れ）。
-    // 当日最大だけで行を組むと、開園直後の「まだ取り込まれていないが今は動いている」
-    // 時間帯にアトラクションが1件も出ない。両方の和集合で組む。
     const keys = [...new Set([...Object.keys(max), ...Object.keys(last)])]
       .filter((k) => (names[k] || {}).watch && (names[k] || {}).park === pk);
     if (!keys.length && !closed.length) continue;
@@ -956,9 +922,6 @@ async function main() {
   const fromUrl = q('park');
   const valid = [...PARK_KEYS, 'both'];
   parkMode = valid.includes(fromUrl) ? fromUrl : (valid.includes(stored) ? stored : 'both');
-  // 既定は今日。?date= に過去日が残っていても今日で開く。
-  // syncUrl が毎回 ?date= を書き戻すため、一度開いた日がブックマークやタブ復元に
-  // 貼り付き、翌日以降もその日で開いてしまっていた。
   const wanted = /^\d{4}-\d{2}-\d{2}$/.test(q('date') || '') ? q('date') : null;
   currentDate = wanted && wanted >= data.dates.today ? wanted : data.dates.today;
   live = await loadLive(data);

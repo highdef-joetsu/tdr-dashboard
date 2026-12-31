@@ -3,7 +3,7 @@ name: テスト
 on:
   push:
     branches: [main]
-    paths: ["collectors/**", "tests/**", "config/**", "requirements.txt"]
+    paths: ["collectors/**", "tests/**", "config/**", "requirements.txt", "docs/*.html", "docs/*.css", "docs/*.js"]
   pull_request:
   workflow_dispatch:
 
@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: 公開される画面に説明コメントが無いか
+        run: node tools/public-comments/comments.mjs check docs
       - uses: actions/setup-python@v7
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
