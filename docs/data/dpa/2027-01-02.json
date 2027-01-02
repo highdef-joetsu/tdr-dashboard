@@ -5,11 +5,17 @@
         {
           "at": "2027-01-02T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T17:05:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2027-01-02T17:05:59+09:00",
+      "first_sold_out_at": "2027-01-02T17:05:59+09:00",
       "park": "tdl",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "beauty_and_the_beast": {
       "events": [
@@ -38,11 +44,17 @@
         {
           "at": "2027-01-02T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T15:20:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2027-01-02T15:20:59+09:00",
+      "first_sold_out_at": "2027-01-02T15:20:59+09:00",
       "park": "tds",
       "price": 2000,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "frozen_journey": {
       "events": [
@@ -62,9 +74,54 @@
         {
           "at": "2027-01-02T11:55:59+09:00",
           "state": "FINISHED"
+        },
+        {
+          "at": "2027-01-02T14:25:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T14:30:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2027-01-02T15:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T15:15:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2027-01-02T16:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T16:15:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2027-01-02T17:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T17:15:59+09:00",
+          "state": "FINISHED"
+        },
+        {
+          "at": "2027-01-02T18:05:59+09:00",
+          "note": "resale",
+          "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T18:20:59+09:00",
+          "state": "FINISHED"
         }
       ],
-      "final_sold_out_at": "2027-01-02T11:55:59+09:00",
+      "final_sold_out_at": "2027-01-02T18:20:59+09:00",
       "first_sold_out_at": "2027-01-02T09:15:59+09:00",
       "park": "tds",
       "price": 2500,
@@ -185,11 +242,17 @@
         {
           "at": "2027-01-02T08:00:59+09:00",
           "state": "AVAILABLE"
+        },
+        {
+          "at": "2027-01-02T15:25:59+09:00",
+          "state": "FINISHED"
         }
       ],
+      "final_sold_out_at": "2027-01-02T15:25:59+09:00",
+      "first_sold_out_at": "2027-01-02T15:25:59+09:00",
       "park": "tds",
       "price": 1500,
-      "status_at_close": "on_sale"
+      "status_at_close": "sold_out"
     },
     "toy_story_mania": {
       "events": [
@@ -220,6 +283,6 @@
       "open": "2027-01-02T09:00:00+09:00"
     }
   },
-  "last_polled_at": "2027-01-02T12:25:59+09:00",
+  "last_polled_at": "2027-01-02T19:45:59+09:00",
   "source": "themeparks.wiki"
 }
