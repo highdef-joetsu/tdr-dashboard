@@ -41,77 +41,7 @@
         ],
         "waits": {}
       },
-      "samples": [
-        {
-          "at": "2026-09-03T19:02:26+09:00",
-          "closed": [
-            "haunted_mansion"
-          ],
-          "waits": {
-            "baymax": 80,
-            "beauty_and_the_beast": 40,
-            "big_thunder": 30,
-            "monsters_inc": 20,
-            "pooh": 30,
-            "splash_mountain": 40
-          }
-        },
-        {
-          "at": "2026-09-03T19:02:51+09:00",
-          "closed": [
-            "haunted_mansion"
-          ],
-          "waits": {
-            "baymax": 80,
-            "beauty_and_the_beast": 40,
-            "big_thunder": 30,
-            "monsters_inc": 20,
-            "pooh": 30,
-            "splash_mountain": 40
-          }
-        },
-        {
-          "at": "2026-09-03T19:07:57+09:00",
-          "closed": [
-            "haunted_mansion"
-          ],
-          "waits": {
-            "baymax": 80,
-            "beauty_and_the_beast": 40,
-            "big_thunder": 25,
-            "monsters_inc": 20,
-            "pooh": 30,
-            "splash_mountain": 30
-          }
-        },
-        {
-          "at": "2026-09-03T20:53:36+09:00",
-          "closed": [
-            "haunted_mansion"
-          ],
-          "waits": {
-            "baymax": 0,
-            "beauty_and_the_beast": 20,
-            "big_thunder": 15,
-            "monsters_inc": 10,
-            "pooh": 8,
-            "splash_mountain": 0
-          }
-        },
-        {
-          "at": "2026-09-03T23:22:52+09:00",
-          "closed": [
-            "baymax",
-            "beauty_and_the_beast",
-            "big_thunder",
-            "haunted_mansion",
-            "monsters_inc",
-            "pooh",
-            "splash_mountain"
-          ],
-          "waits": {}
-        }
-      ],
+      "rolled_up": true,
       "unmapped": [
         "Alice's Tea Party",
         "Beaver Brothers Explorer Canoes",
@@ -195,87 +125,7 @@
         ],
         "waits": {}
       },
-      "samples": [
-        {
-          "at": "2026-09-03T19:02:26+09:00",
-          "closed": [
-            "indiana_jones"
-          ],
-          "waits": {
-            "center_of_the_earth": 120,
-            "frozen_journey": 100,
-            "peter_pan": 20,
-            "raging_spirits": 50,
-            "rapunzel_lantern": 40,
-            "soaring": 100,
-            "tower_of_terror": 120,
-            "toy_story_mania": 90
-          }
-        },
-        {
-          "at": "2026-09-03T19:02:51+09:00",
-          "closed": [
-            "indiana_jones"
-          ],
-          "waits": {
-            "center_of_the_earth": 120,
-            "frozen_journey": 100,
-            "peter_pan": 20,
-            "raging_spirits": 50,
-            "rapunzel_lantern": 40,
-            "soaring": 100,
-            "tower_of_terror": 120,
-            "toy_story_mania": 100
-          }
-        },
-        {
-          "at": "2026-09-03T19:07:57+09:00",
-          "closed": [
-            "indiana_jones"
-          ],
-          "waits": {
-            "center_of_the_earth": 120,
-            "frozen_journey": 100,
-            "peter_pan": 25,
-            "raging_spirits": 50,
-            "rapunzel_lantern": 30,
-            "soaring": 100,
-            "tower_of_terror": 120,
-            "toy_story_mania": 100
-          }
-        },
-        {
-          "at": "2026-09-03T20:53:36+09:00",
-          "closed": [
-            "indiana_jones"
-          ],
-          "waits": {
-            "center_of_the_earth": 0,
-            "frozen_journey": 0,
-            "peter_pan": 5,
-            "raging_spirits": 0,
-            "rapunzel_lantern": 10,
-            "soaring": 0,
-            "tower_of_terror": 0,
-            "toy_story_mania": 0
-          }
-        },
-        {
-          "at": "2026-09-03T23:22:52+09:00",
-          "closed": [
-            "center_of_the_earth",
-            "frozen_journey",
-            "indiana_jones",
-            "peter_pan",
-            "raging_spirits",
-            "rapunzel_lantern",
-            "soaring",
-            "tower_of_terror",
-            "toy_story_mania"
-          ],
-          "waits": {}
-        }
-      ],
+      "rolled_up": true,
       "unmapped": [
         "20,000 Leagues Under the Sea",
         "Aquatopia",
@@ -305,5 +155,6 @@
       ]
     }
   },
+  "rolled_up_at": "2027-01-02T09:54:47+09:00",
   "source": "queue-times.com"
 }

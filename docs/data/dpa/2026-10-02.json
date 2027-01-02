@@ -1,313 +1,140 @@
 {
   "attractions": {
     "baymax": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:01:00+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T17:01:00+09:00",
       "first_sold_out_at": "2026-10-02T17:01:00+09:00",
       "park": "tdl",
       "price": 1500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "beauty_and_the_beast": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:01:00+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T17:01:00+09:00",
       "first_sold_out_at": "2026-10-02T17:01:00+09:00",
       "park": "tdl",
       "price": 2500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "big_thunder": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:05:52+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T17:05:52+09:00",
       "first_sold_out_at": "2026-10-02T17:05:52+09:00",
       "park": "tdl",
       "price": 1500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "center_of_the_earth": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T13:40:54+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T13:40:54+09:00",
       "first_sold_out_at": "2026-10-02T13:40:54+09:00",
       "park": "tds",
       "price": 2000,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "frozen_journey": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T09:35:49+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T11:05:57+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T11:16:10+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T12:05:59+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T12:11:00+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T14:05:50+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T14:10:55+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T15:05:50+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T15:10:49+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T16:05:54+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T16:15:57+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T17:05:52+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:10:56+09:00",
-          "state": "FINISHED"
-        },
-        {
-          "at": "2026-10-02T18:05:52+09:00",
-          "note": "resale",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T18:20:55+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T18:20:55+09:00",
       "first_sold_out_at": "2026-10-02T09:35:49+09:00",
       "park": "tds",
       "price": 2500,
+      "resale": true,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "haunted_mansion": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:01:00+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T17:01:00+09:00",
       "first_sold_out_at": "2026-10-02T17:01:00+09:00",
       "park": "tdl",
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "indiana_jones": {
-      "events": [],
-      "park": "tds"
+      "park": "tds",
+      "resale": false,
+      "rolled_up": true
     },
     "monsters_inc": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:01:00+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T17:01:00+09:00",
       "first_sold_out_at": "2026-10-02T17:01:00+09:00",
       "park": "tdl",
       "price": 1000,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "peter_pan": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T20:01:02+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T20:01:02+09:00",
       "first_sold_out_at": "2026-10-02T20:01:02+09:00",
       "park": "tds",
       "price": 2000,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "pooh": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T17:01:00+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T17:01:00+09:00",
       "first_sold_out_at": "2026-10-02T17:01:00+09:00",
       "park": "tdl",
       "price": 1500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "raging_spirits": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T20:01:02+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T20:01:02+09:00",
       "first_sold_out_at": "2026-10-02T20:01:02+09:00",
       "park": "tds",
       "price": 1500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "rapunzel_lantern": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T20:01:02+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T20:01:02+09:00",
       "first_sold_out_at": "2026-10-02T20:01:02+09:00",
       "park": "tds",
       "price": 2000,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "soaring": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T11:16:10+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T11:16:10+09:00",
       "first_sold_out_at": "2026-10-02T11:16:10+09:00",
       "park": "tds",
       "price": 2500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "splash_mountain": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T16:50:57+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T16:50:57+09:00",
       "first_sold_out_at": "2026-10-02T16:50:57+09:00",
       "park": "tdl",
       "price": 1500,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     },
     "tower_of_terror": {
-      "events": [],
       "park": "tds",
       "price": 1500,
-      "price_source": "ledger"
+      "price_source": "ledger",
+      "resale": false,
+      "rolled_up": true
     },
     "toy_story_mania": {
-      "events": [
-        {
-          "at": "2026-10-02T08:01:26+09:00",
-          "state": "AVAILABLE"
-        },
-        {
-          "at": "2026-10-02T14:15:50+09:00",
-          "state": "FINISHED"
-        }
-      ],
       "final_sold_out_at": "2026-10-02T14:15:50+09:00",
       "first_sold_out_at": "2026-10-02T14:15:50+09:00",
       "park": "tds",
       "price": 2000,
+      "resale": false,
+      "rolled_up": true,
       "status_at_close": "sold_out"
     }
   },
@@ -323,5 +150,6 @@
     }
   },
   "last_polled_at": "2026-10-02T21:55:51+09:00",
+  "rolled_up_at": "2027-01-02T09:54:47+09:00",
   "source": "themeparks.wiki"
 }
